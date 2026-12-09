@@ -72,9 +72,9 @@ FRAME_YAW = {"front": math.pi / 2, "back": -math.pi / 2, "left": 0.0, "right": m
 
 # Mass: the reference pallet weighs about 25 kg; spread over the part volumes.
 MASS = 25.0
-PALETTE = {  # linear RGB, roughness; same family as the collection's neutral palette
-    "wood": ((0.40, 0.25, 0.12, 1.0), 0.72),
-    "block": ((0.24, 0.15, 0.08, 1.0), 0.80),
+PALETTE = {  # linear RGB, roughness; the collection's shared accent, as on #163's pallet
+    "wood": ((0.302, 0.086, 0.043, 1.0), 0.42),
+    "block": ((0.302, 0.086, 0.043, 1.0), 0.42),
 }
 
 
