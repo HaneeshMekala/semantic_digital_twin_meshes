@@ -70,7 +70,7 @@
    "title": "Material Handling",
    "blurb": "Pallet trucks, tipping skips and other equipment for moving loads around a warehouse.",
    "added": "2026-10-19",
-   "count": 6
+   "count": 7
   },
   {
    "key": "ladders-steps",
@@ -16973,6 +16973,58 @@
    },
    "variant_of": null,
    "folder": "robot-cell-equipment/169-amr_two_tote_top_module"
+  },
+  {
+   "slug": "euro_pallet",
+   "name": "Euro Pallet, Empty",
+   "desc": "Empty 1200 x 800 x 144 mm four-way block pallet: five top boards on three cross boards, nine blocks and three bottom boards, with open fork pockets on all four sides.",
+   "size": [
+    0.8,
+    1.2,
+    0.144
+   ],
+   "joints": [],
+   "frames": [
+    {
+     "name": "euro_pallet_top_surface",
+     "link": "euro_pallet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "euro_pallet_front_fork_entry",
+     "link": "euro_pallet_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "euro_pallet_back_fork_entry",
+     "link": "euro_pallet_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "euro_pallet_left_fork_entry",
+     "link": "euro_pallet_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "euro_pallet_right_fork_entry",
+     "link": "euro_pallet_body",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "170",
+   "category": "material-handling",
+   "added": "2026-12-09",
+   "fingerprint": {
+    "type": "pallet",
+    "joints": {},
+    "size_m": [
+     0.8,
+     1.2,
+     0.144
+    ]
+   },
+   "variant_of": null,
+   "folder": "material-handling/170-euro_pallet"
   }
  ]
 }
