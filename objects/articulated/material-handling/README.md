@@ -2,7 +2,7 @@
 
 Pallet trucks, tipping skips and other equipment for moving loads around a warehouse.
 
-6 objects. Each folder holds `model.blend`, `model.urdf`, `assets/*.glb`, the model's `README.md` and `NOTICE.md`, and two renders (`renders/rest.webp` closed, `renders/open.webp` with the moving parts open).
+7 objects. Each folder holds `model.blend`, `model.urdf`, `assets/*.glb`, the model's `README.md` and `NOTICE.md`, and two renders (`renders/rest.webp` closed, `renders/open.webp` with the moving parts open).
 
 | Closed | Open | Object | Size W × D × H (cm) | Moving joints | Interaction frames |
 | --- | --- | --- | --- | --- | --- |
@@ -12,5 +12,6 @@ Pallet trucks, tipping skips and other equipment for moving loads around a wareh
 | <img src="./163-palletised_carton_load/renders/rest.webp" width="160"> | <img src="./163-palletised_carton_load/renders/open.webp" width="160"> | **[#163 Palletised Carton Load](./163-palletised_carton_load/)**<br>Flat 1200 x 800 block pallet carrying three layers of taped 600 x 400 cartons, as stored in pallet racking. | 80 × 120 × 104 | none | 4 |
 | <img src="./166-roller_conveyor_end_stop/renders/rest.webp" width="160"> | <img src="./166-roller_conveyor_end_stop/renders/open.webp" width="160"> | **[#166 Roller Conveyor with End Stop](./166-roller_conveyor_end_stop/)**<br>Straight roller conveyor at bench height on aluminium-profile legs, with side guides, an end stop and a photo-eye at the pick end and a side-mounted drive box. | 45 × 215 × 98 | none | 3 |
 | <img src="./167-tote_buffer_table/renders/rest.webp" width="160"> | <img src="./167-tote_buffer_table/renders/open.webp" width="160"> | **[#167 Tote Buffer Table, Two Nests](./167-tote_buffer_table/)**<br>Stainless table with two tote nests side by side, each framed by four L-shaped corner guides and watched by a presence sensor. | 84 × 50 × 94 | none | 4 |
+| <img src="./170-euro_pallet/renders/rest.webp" width="160"> | <img src="./170-euro_pallet/renders/open.webp" width="160"> | **[#170 Euro Pallet, Empty](./170-euro_pallet/)**<br>Empty 1200 x 800 x 144 mm four-way block pallet: five top boards on three cross boards, nine blocks and three bottom boards, with open fork pockets on all four sides. | 80 × 120 × 14 | none | 5 |
 
 [← All categories](../)
