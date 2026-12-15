@@ -1,0 +1,111 @@
+{
+  "framesPerSecond": 1,
+  "frames": [
+    {
+      "workbench_drawers_cupboard_drawer_1_joint": 0.2991,
+      "workbench_drawers_cupboard_drawer_2_joint": 0.2991,
+      "workbench_drawers_cupboard_door_joint": 1.4,
+      "hand_pallet_truck_loaded_forks_joint": 0.11,
+      "hand_pallet_truck_loaded_drawbar_joint": 1.0,
+      "hand_pallet_truck_loaded_release_lever_joint": 0.45,
+      "hand_pallet_truck_loaded_left_steer_wheel_joint": 0.0,
+      "hand_pallet_truck_loaded_right_steer_wheel_joint": 0.0,
+      "hand_pallet_truck_loaded_left_load_roller_joint": 0.0,
+      "hand_pallet_truck_loaded_right_load_roller_joint": 0.0
+    }
+  ],
+  "objects": [
+    {
+      "pallet_truck": [
+        -1.4,
+        0.24499999999999977,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_1a": [
+        -2.275,
+        1.85,
+        0.0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_1b": [
+        -1.4,
+        1.85,
+        0.0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_1c": [
+        -0.525,
+        1.85,
+        0.0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_2a": [
+        -2.275,
+        1.85,
+        1.6,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_2b": [
+        -1.4,
+        1.85,
+        1.6,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_2c": [
+        -0.525,
+        1.85,
+        1.6,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_3a": [
+        -2.275,
+        1.85,
+        3.1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_3b": [
+        -1.4,
+        1.85,
+        3.1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rack_load_3c": [
+        -0.525,
+        1.85,
+        3.1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

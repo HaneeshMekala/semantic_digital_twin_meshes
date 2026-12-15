@@ -1,0 +1,210 @@
+{
+  "name": "production_cell_open",
+  "environmentName": "Production Cell",
+  "task": "Pallet storage and workbench \u00b7 all parts open, rack loaded",
+  "framesPerSecond": 1,
+  "trajectory": "trajectory_open.json",
+  "camera": {
+    "position": [
+      1.2,
+      -9.2,
+      6.8
+    ],
+    "target": [
+      0.3,
+      0.6,
+      1.2
+    ]
+  },
+  "models": [
+    {
+      "name": "production_cell",
+      "urdf": "environment.urdf",
+      "prefix": "",
+      "robot": false,
+      "movableJoints": [
+        "workbench_drawers_cupboard_drawer_1_joint",
+        "workbench_drawers_cupboard_drawer_2_joint",
+        "workbench_drawers_cupboard_door_joint"
+      ],
+      "preserveMaterials": true
+    }
+  ],
+  "objects": [
+    {
+      "id": "pallet_truck",
+      "key": "hand_pallet_truck_loaded",
+      "urdf": "hand_pallet_truck_loaded.urdf",
+      "prefix": "pallet_truck_",
+      "spawn": [
+        -1.4,
+        0.24499999999999977,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_1a",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_1a_",
+      "spawn": [
+        -2.275,
+        1.85,
+        0.0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_1b",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_1b_",
+      "spawn": [
+        -1.4,
+        1.85,
+        0.0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_1c",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_1c_",
+      "spawn": [
+        -0.525,
+        1.85,
+        0.0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_2a",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_2a_",
+      "spawn": [
+        -2.275,
+        1.85,
+        1.6,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_2b",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_2b_",
+      "spawn": [
+        -1.4,
+        1.85,
+        1.6,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_2c",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_2c_",
+      "spawn": [
+        -0.525,
+        1.85,
+        1.6,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_3a",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_3a_",
+      "spawn": [
+        -2.275,
+        1.85,
+        3.1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_3b",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_3b_",
+      "spawn": [
+        -1.4,
+        1.85,
+        3.1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rack_load_3c",
+      "key": "palletised_carton_load",
+      "urdf": "palletised_carton_load.urdf",
+      "prefix": "rack_load_3c_",
+      "spawn": [
+        -0.525,
+        1.85,
+        3.1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "layout": {
+    "room_inner_m": [
+      6.0,
+      5.0,
+      4.5
+    ],
+    "aisle_in_front_of_rack_m": 3.8,
+    "placements": {
+      "pallet_rack_bay_three_levels": [
+        -1.4,
+        1.8499999999999999,
+        0.0
+      ],
+      "workbench_drawers_cupboard": [
+        2.525,
+        0.9,
+        -1.5707963
+      ],
+      "pallet_truck": [
+        -1.4,
+        0.24499999999999977,
+        0.0
+      ]
+    }
+  }
+}
