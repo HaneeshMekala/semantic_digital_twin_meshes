@@ -2,7 +2,6 @@
 
 Empty 1200 x 800 x 144 mm four-way block pallet: five top boards on three cross boards, nine blocks and three bottom boards, with open fork pockets on all four sides.
 
-Original concept model, requested and directed by Yaharu (GitHub: HaneeshMekala), built with Claude.
 Typology drawn from the published Euro pallet specification; not a replica of, or affiliated with, any manufacturer's product.
 
 `model.blend` is editable in Blender 4.0 or newer. Its timeline shows rest at frame 1,

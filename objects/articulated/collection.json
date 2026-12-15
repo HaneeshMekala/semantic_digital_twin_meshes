@@ -70,7 +70,7 @@
    "title": "Material Handling",
    "blurb": "Pallet trucks, tipping skips and other equipment for moving loads around a warehouse.",
    "added": "2026-10-19",
-   "count": 7
+   "count": 8
   },
   {
    "key": "ladders-steps",
@@ -17199,6 +17199,127 @@
    },
    "variant_of": "134",
    "folder": "storage-shelving/172-pallet_rack_bay_three_levels"
+  },
+  {
+   "slug": "hand_pallet_truck_loaded",
+   "name": "Hand Pallet Truck, Loaded",
+   "desc": "The hand pallet truck carrying one palletised carton load on its forks: pumping the drawbar lifts the forks and the load with them.",
+   "size": [
+    0.8,
+    1.46,
+    1.228
+   ],
+   "joints": [
+    {
+     "name": "hand_pallet_truck_loaded_forks_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.115,
+     "inspect": 0.11
+    },
+    {
+     "name": "hand_pallet_truck_loaded_drawbar_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.2,
+     "inspect": 1.0
+    },
+    {
+     "name": "hand_pallet_truck_loaded_release_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.5,
+     "inspect": 0.45
+    },
+    {
+     "name": "hand_pallet_truck_loaded_left_steer_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "hand_pallet_truck_loaded_right_steer_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "hand_pallet_truck_loaded_left_load_roller_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "hand_pallet_truck_loaded_right_load_roller_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "hand_pallet_truck_loaded_tether_anchor",
+     "link": "hand_pallet_truck_loaded_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_fork_surface",
+     "link": "hand_pallet_truck_loaded_forks",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_handle_grip",
+     "link": "hand_pallet_truck_loaded_drawbar",
+     "purpose": "grasp"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_release_lever_tip",
+     "link": "hand_pallet_truck_loaded_release_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_load_load_top_surface",
+     "link": "hand_pallet_truck_loaded_load_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_load_stack_anchor",
+     "link": "hand_pallet_truck_loaded_load_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_load_front_fork_pocket_grip",
+     "link": "hand_pallet_truck_loaded_load_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_load_back_fork_pocket_grip",
+     "link": "hand_pallet_truck_loaded_load_body",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "173",
+   "category": "material-handling",
+   "added": "2026-12-15",
+   "fingerprint": {
+    "type": "pallet truck",
+    "joints": {
+     "continuous": 4,
+     "prismatic": 1,
+     "revolute": 2
+    },
+    "size_m": [
+     0.8,
+     1.46,
+     1.228
+    ]
+   },
+   "variant_of": "144",
+   "folder": "material-handling/173-hand_pallet_truck_loaded"
   }
  ]
 }
