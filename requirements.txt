@@ -1,0 +1,21 @@
+# Python environment for building and checking the meshes in this repository.
+# Python 3.13 is required: bpy 5.3 ships wheels for 3.13 only.
+# Create it with: scripts/setup_env.sh   (pinned versions: requirements.lock)
+
+# Blender as a Python module, headless builds and Cycles renders.
+# Keep it at the same version as the Blender app (5.3), so .blend files open in both.
+bpy==5.3.1
+
+# Images: read and convert the .webp renders.
+pillow
+
+# Meshes: inspect GLB files (bounds, triangle counts) and validate URDFs (PROMPT.md, step 9).
+trimesh
+pygltflib
+yourdfpy
+
+# Read compressed .blend files outside Blender.
+zstandard
+
+# Repository tests.
+pytest

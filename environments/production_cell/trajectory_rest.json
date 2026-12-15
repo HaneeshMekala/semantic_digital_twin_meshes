@@ -1,0 +1,30 @@
+{
+  "framesPerSecond": 1,
+  "frames": [
+    {
+      "workbench_drawers_cupboard_drawer_1_joint": 0.0,
+      "workbench_drawers_cupboard_drawer_2_joint": 0.0,
+      "workbench_drawers_cupboard_door_joint": 0.0,
+      "hand_pallet_truck_loaded_forks_joint": 0.0,
+      "hand_pallet_truck_loaded_drawbar_joint": 0.0,
+      "hand_pallet_truck_loaded_release_lever_joint": 0.0,
+      "hand_pallet_truck_loaded_left_steer_wheel_joint": 0.0,
+      "hand_pallet_truck_loaded_right_steer_wheel_joint": 0.0,
+      "hand_pallet_truck_loaded_left_load_roller_joint": 0.0,
+      "hand_pallet_truck_loaded_right_load_roller_joint": 0.0
+    }
+  ],
+  "objects": [
+    {
+      "pallet_truck": [
+        -1.4,
+        0.24499999999999977,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}
