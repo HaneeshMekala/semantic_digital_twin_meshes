@@ -12,9 +12,10 @@ Copy this entire folder, including its notices, for an authorized reuse.
 
 Coordinates are metres, Z up, front toward negative Y. Origin at floor level, centre of the footprint.
 Use a unique URDF parser prefix for each instance.
-Collision uses one box per panel, rail and leg (37 boxes), so both drawers and the cupboard stay open and reachable.
+Collision uses one box per panel, rail and leg (41 boxes), so both drawers and the cupboard stay open and reachable.
 Masses/inertias are approximate model parameters from box volumes and typical densities (beech 700, steel 7,850 kg/m³;
 fronts treated as hollow), not manufacturer specifications. Uprights and rails are solid boxes, so the frame mass is on the high side.
+The drawer travel, 0.75 x inner depth, matches a 500 mm three-quarter-extension slide.
 
 ## Reference dimensions
 
@@ -27,6 +28,7 @@ fronts treated as hollow), not manufacturer specifications. Uprights and rails a
 | Door | 644 wide x 500 high | catalogue |
 | Cabinet | 650 x 600 deep, hung under the top | depth chosen by us |
 | Drawer box | 622 x 500 x 80, 12.5 mm runner space each side | chosen by us |
+| Drawer slide, drawer strip | 500 long x 35 high x 6 thick, each side | chosen by us |
 | Sheet / gaps / front thickness | 1.5 / 3 / 20 | chosen by us |
 
 ## Moving parts
@@ -35,7 +37,7 @@ fronts treated as hollow), not manufacturer specifications. Uprights and rails a
 | --- | --- | --- |
 | `workbench_drawers_cupboard_drawer_1_joint` | prismatic, 0 to 0.3739 m along −Y | 0.2991 |
 | `workbench_drawers_cupboard_drawer_2_joint` | prismatic, 0 to 0.3739 m along −Y | 0.2991 |
-| `workbench_drawers_cupboard_door_joint` | revolute, 0 to 1.92 rad, hinge on the right edge | 1.40 |
+| `workbench_drawers_cupboard_door_joint` | revolute, 0 to 1.92 rad, hinge on the left edge | 1.40 |
 
 ## Interaction frames
 
@@ -51,5 +53,5 @@ fronts treated as hollow), not manufacturer specifications. Uprights and rails a
 | `workbench_drawers_cupboard_worktop_surface` | `workbench_drawers_cupboard_body` | place_surface |
 | `workbench_drawers_cupboard_wall_anchor` | `workbench_drawers_cupboard_body` | wall_mount |
 
-The URDF supplies geometry, articulation and frames. It does not model drawer runners, soft-close or locks,
+The URDF supplies geometry, articulation and frames. It does not model the slides' cabinet and middle strips or ball bearings, soft-close or locks,
 the worktop's load rating (750 kg distributed on the reference bench), floor levelling or tip-over behaviour.

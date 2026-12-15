@@ -175,18 +175,18 @@ def build_cupboard():
     """
     z0, z1 = DOOR_SLOT
     door_h = z1 - z0
-    hinge = (CAB_X1 - GAP, CAB_Y0 - FRONT_T, z0)           # joint origin, body frame
+    hinge = (CAB_X0 + GAP, CAB_Y0 - FRONT_T, z0)           # joint origin, body frame
     # In the door's link frame the hinge is at (0, 0, 0); the door extends to -X and +Y.
-    boxes = [Box((-FRONT_W / 2, FRONT_T / 2, door_h / 2), (FRONT_W, FRONT_T, door_h), "steel")]
+    boxes = [Box((FRONT_W / 2, FRONT_T / 2, door_h / 2), (FRONT_W, FRONT_T, door_h), "steel")]
     # Vertical bar handle near the free (left) edge, 25 mm in front of the door.
-    handle_x, handle_len = -FRONT_W + 0.045, 0.160
+    handle_x, handle_len = FRONT_W - 0.045, 0.160
     handle_z = door_h - 0.120
     boxes.append(Box((handle_x, -0.0215, handle_z), (0.012, 0.012, handle_len), "accent"))
     for dz in (-handle_len / 2 + 0.006, handle_len / 2 - 0.006):
         boxes.append(Box((handle_x, -0.0085, handle_z + dz), (0.012, 0.017, 0.012), "accent"))
     door = Link(
         "door", boxes,
-        Joint("revolute", hinge, (0, 0, 1), 0.0, 1.92, 1.40),
+        Joint("revolute", hinge, (0, 0, -1), 0.0, 1.92, 1.40),
         [Frame("door_grip", (handle_x, -0.0215, handle_z), "grasp", (0, -math.pi / 2, 0))],
     )
 
@@ -235,6 +235,12 @@ def build_drawers():
         for sx in (-1, 1):
             boxes.append(Box((sx * (box_w / 2 - SHEET / 2), y0 + box_d / 2, bz + box_h / 2),
                              (SHEET, box_d, box_h), "steel"))
+        # Slide rail, drawer strip: on the outside of each side panel, in the runner gap.
+        # The cabinet strip is hidden behind the carcass sides and not modelled.
+        rail_t, rail_h = 0.006, 0.035                    # thickness (X) and height (Z)
+        for sx in (-1, 1):
+            boxes.append(Box((sx * (box_w / 2 + rail_t / 2), y0 + box_d / 2, bz + box_h / 2),
+                             (rail_t, box_d, rail_h), "graphite"))
         boxes.append(Box((0, y0 + box_d - SHEET / 2, bz + box_h / 2),
                          (box_w - 2 * SHEET, SHEET, box_h), "steel"))
         # Horizontal bar handle, 25 mm in front of the panel, on two stand-offs

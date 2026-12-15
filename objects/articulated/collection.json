@@ -30,7 +30,7 @@
    "title": "Tables & Desks",
    "blurb": "Desks and tables with height adjustment, drawers, cable flaps and tilting tops.",
    "added": "2026-10-15",
-   "count": 5
+   "count": 6
   },
   {
    "key": "room-dividers",
@@ -17025,6 +17025,103 @@
    },
    "variant_of": null,
    "folder": "material-handling/170-euro_pallet"
+  },
+  {
+   "slug": "workbench_drawers_cupboard",
+   "name": "Workbench with Drawers and Cupboard",
+   "desc": "Steel-frame workbench with a beech top and a cabinet hung under the right side: two drawers above a hinged-door cupboard with a shelf, knee space on the left.",
+   "size": [
+    1.5,
+    0.75,
+    0.84
+   ],
+   "joints": [
+    {
+     "name": "workbench_drawers_cupboard_drawer_1_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.3739,
+     "inspect": 0.2991
+    },
+    {
+     "name": "workbench_drawers_cupboard_drawer_2_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.3739,
+     "inspect": 0.2991
+    },
+    {
+     "name": "workbench_drawers_cupboard_door_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.92,
+     "inspect": 1.4
+    }
+   ],
+   "frames": [
+    {
+     "name": "workbench_drawers_cupboard_drawer_1_grip",
+     "link": "workbench_drawers_cupboard_drawer_1",
+     "purpose": "grasp"
+    },
+    {
+     "name": "workbench_drawers_cupboard_drawer_1_volume",
+     "link": "workbench_drawers_cupboard_drawer_1",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "workbench_drawers_cupboard_drawer_2_grip",
+     "link": "workbench_drawers_cupboard_drawer_2",
+     "purpose": "grasp"
+    },
+    {
+     "name": "workbench_drawers_cupboard_drawer_2_volume",
+     "link": "workbench_drawers_cupboard_drawer_2",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "workbench_drawers_cupboard_door_grip",
+     "link": "workbench_drawers_cupboard_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "workbench_drawers_cupboard_cupboard_shelf_surface",
+     "link": "workbench_drawers_cupboard_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "workbench_drawers_cupboard_cupboard_volume",
+     "link": "workbench_drawers_cupboard_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "workbench_drawers_cupboard_worktop_surface",
+     "link": "workbench_drawers_cupboard_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "workbench_drawers_cupboard_wall_anchor",
+     "link": "workbench_drawers_cupboard_body",
+     "purpose": "wall_mount"
+    }
+   ],
+   "id": "171",
+   "category": "tables-desks",
+   "added": "2026-12-09",
+   "fingerprint": {
+    "type": "workbench",
+    "joints": {
+     "prismatic": 2,
+     "revolute": 1
+    },
+    "size_m": [
+     1.5,
+     0.75,
+     0.84
+    ]
+   },
+   "variant_of": null,
+   "folder": "tables-desks/171-workbench_drawers_cupboard"
   }
  ]
 }
