@@ -19,6 +19,7 @@ These are original concept models in common product typologies, not replicas of 
 | <img src="./ladders-steps/146-mobile_platform_steps/renders/rest.webp" width="120"> | **[Ladders & Steps](./ladders-steps/)** | Mobile platform steps for reaching upper shelf levels safely. | 1 |
 | <img src="./hazardous-storage/147-fire_safety_cabinet/renders/rest.webp" width="120"> | **[Hazardous Materials Storage](./hazardous-storage/)** | Safety and chemical cabinets, sump pallets and depots for flammable or polluting substances. | 4 |
 | <img src="./robot-cell-equipment/164-uvc_tote_chamber/renders/rest.webp" width="120"> | **[Robot Cell Equipment](./robot-cell-equipment/)** | Robot portals, grippers, AMR top modules and process stations that automated cells are built from. | 4 |
+| <img src="./safety-equipment/174-co2_fire_extinguisher_5kg/renders/rest.webp" width="120"> | **[Safety Equipment](./safety-equipment/)** | Fire extinguishers and other emergency equipment kept at hand in work areas. | 1 |
 
 ## Layout
 

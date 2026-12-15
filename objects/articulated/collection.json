@@ -95,6 +95,14 @@
    "blurb": "Robot portals, grippers, AMR top modules and process stations that automated cells are built from.",
    "added": "2026-10-30",
    "count": 4
+  },
+  {
+   "key": "safety-equipment",
+   "code": "SF",
+   "title": "Safety Equipment",
+   "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
+   "added": "2026-12-15",
+   "count": 1
   }
  ],
  "objects": [
@@ -17320,6 +17328,83 @@
    },
    "variant_of": "144",
    "folder": "material-handling/173-hand_pallet_truck_loaded"
+  },
+  {
+   "slug": "co2_fire_extinguisher_5kg",
+   "name": "CO2 Fire Extinguisher, 5 kg",
+   "desc": "Portable 5 kg CO2 extinguisher: squeeze lever over a carry handle, a sideways safety pin, and a swivel horn that swings forward from its clip.",
+   "size": [
+    0.237,
+    0.217,
+    0.707
+   ],
+   "joints": [
+    {
+     "name": "co2_fire_extinguisher_5kg_squeeze_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.25,
+     "inspect": 0.25
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_safety_pin_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.04,
+     "inspect": 0.04
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_horn_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.57,
+     "inspect": 1.4
+    }
+   ],
+   "frames": [
+    {
+     "name": "co2_fire_extinguisher_5kg_carry_handle_grip",
+     "link": "co2_fire_extinguisher_5kg_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_wall_anchor",
+     "link": "co2_fire_extinguisher_5kg_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_squeeze_lever_press",
+     "link": "co2_fire_extinguisher_5kg_squeeze_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_safety_pin_ring",
+     "link": "co2_fire_extinguisher_5kg_safety_pin",
+     "purpose": "grasp"
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_horn_grip",
+     "link": "co2_fire_extinguisher_5kg_horn",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "174",
+   "category": "safety-equipment",
+   "added": "2026-12-15",
+   "fingerprint": {
+    "type": "fire extinguisher",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 2
+    },
+    "size_m": [
+     0.237,
+     0.217,
+     0.707
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/174-co2_fire_extinguisher_5kg"
   }
  ]
 }
