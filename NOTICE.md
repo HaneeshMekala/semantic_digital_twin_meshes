@@ -10,7 +10,7 @@
 ## Covered: Copyright (c) 2026, Vanessa Hassouna
 
 - `environments/aicor_medical_lab/` and `objects/laboratory/` (including the centrifuge manuals): the AICOR laboratory
-  assets and the manuals of the simulated centrifuge.
+  assets and the manuals of the simulated centrifuge, except the devices #174–#185 named below.
 - `objects/articulated/`: objects #151 and later, except #170–#173, and the entries and rows that
   describe them in `collection.json` and the catalogue READMEs.
 - The repository's top-level `README.md`, `NOTICE.md` and `rights.json`.
@@ -34,6 +34,13 @@ Licensed under the BSD 3-Clause License, see [LICENSE.txt](LICENSE.txt) (SPDX: `
   the model itself stays with the copyright holder named in that folder's `NOTICE.md`.
 - The produce models in `objects/produce/` (2026-12-01). Each model folder carries its own
   `LICENSE.txt` and names him in its `NOTICE.md` and `README.md`.
+- The laboratory devices #174–#185 (2026-12-15) in `objects/laboratory/`: `bottle_top_dispenser/`,
+  `laboratory_bottle/`, `adjustable_pipette/`, `pipette_tip_rack/`, `refill_tip_rack/`,
+  `twist_button_pipette/`, `sample_cup/`, `disposable_syringe/`, `syringe_filter/`,
+  `autosampler_syringe/`, `bench_meter/` and `gantry_autosampler/`, their entries in
+  `objects/laboratory/collection.json` and the lines that describe them in the READMEs, and the
+  scripts that build them: `scripts/laboratory_model.py` and the `scripts/build_<folder>.py` of
+  each. Each folder carries its own `LICENSE.txt` and names him in its `NOTICE.md` and `README.md`.
 
 ## Not covered
 

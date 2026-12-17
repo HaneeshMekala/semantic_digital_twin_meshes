@@ -3,7 +3,8 @@
 Reusable 3D objects and assembled environments, developed for AICOR Solutions.
 
 **Author and design direction:** Vanessa Hassouna (33067562+sunava@users.noreply.github.com).
-Objects #001–#150 and #170–#173, the produce models and the semantic annotations: Yannick Schröder.
+Objects #001–#150 and #170–#173, the laboratory devices #174–#185, the produce models and the
+semantic annotations: Yannick Schröder.
 Licensed under the [BSD 3-Clause License](LICENSE.txt) within the scope described 
 in [NOTICE.md](NOTICE.md), which lists the copyright holder of each part.
 
@@ -14,13 +15,25 @@ objects/                         independently loadable models
   articulated/                   168 models, organised by category
     collection.json              web-catalogue metadata
     <category>/<id>-<slug>/       Blender, URDF, meshes, previews and notices
-  laboratory/                    five portable laboratory devices, articulated and rigid
+  laboratory/                    17 portable laboratory devices, articulated and rigid
     collection.json              laboratory web-catalogue metadata
+    adjustable_pipette/
+    autosampler_syringe/
+    bench_meter/
+    bottle_top_dispenser/
     centrifuge/                  includes manuals/v1.md and manuals/v2.md
+    disposable_syringe/
     dual_dispenser/
+    gantry_autosampler/          includes the loose vials
+    laboratory_bottle/
+    pipette_tip_rack/            includes the loose tips
+    refill_tip_rack/             includes the loose tips and the insert alone
     refrigerator/
+    sample_cup/
     scale/
+    syringe_filter/
     tube_rack/
+    twist_button_pipette/
   produce/                       fruits and vegetables split into their parts
     avocado/                     skin, flesh and pit as painted glTF parts
 environments/                    assembled scenes and their configuration
@@ -32,9 +45,9 @@ environments/                    assembled scenes and their configuration
 - **[Environments](environments/README.md):** load an assembled scene with its
   placements, configuration and supporting assets. The medical laboratory is a
   complete environment, even though it contains individually movable objects.
-- **[Web catalogue](https://sunava.github.io/private_meshes/):** browse all 162
+- **[Web catalogue](https://sunava.github.io/private_meshes/):** browse all 185
   models, filter articulated or rigid objects, compare available poses and
-  download complete model folders. The Laboratory category includes all five devices.
+  download complete model folders. The Laboratory category includes all 17 devices.
 
 Model geometry, joint names, materials and scene placements are preserved by the
 folder reorganisation. The laboratory environment remains a self-contained
