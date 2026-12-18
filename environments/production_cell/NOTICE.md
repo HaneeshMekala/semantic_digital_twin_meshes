@@ -1,6 +1,6 @@
 # Notice: Production Cell
 
-Original environment, requested and directed by Yaharu (GitHub: HaneeshMekala), built with Claude.
+Original concept model. Principal author and design direction: Haneesh Mekala.
 
 It assembles models from this repository, each under its own notice:
 

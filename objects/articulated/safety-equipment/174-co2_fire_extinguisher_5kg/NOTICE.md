@@ -1,5 +1,6 @@
 # Notice: CO2 Fire Extinguisher, 5 kg
 
+Original concept model. Principal author and design direction: Haneesh Mekala.
 
 Typology reference: https://cws-fire-safety.com/en/products/fire-extinguishers/co2-fire-extinguishers?hsLang=en
 Size class references (dimensions only): https://www.viking-life.com/products/firefighting-equipment/fire-extinguishers-and-accessories/fire-extinguishers-portable/fire-extinguisher-co2/fire-extinguisher-5-kg-co2-stored-pressure-abs/ ,

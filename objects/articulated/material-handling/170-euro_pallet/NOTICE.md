@@ -1,6 +1,6 @@
 # Notice: Euro Pallet, Empty
 
-Original concept model, requested and directed by Yaharu (GitHub: HaneeshMekala), built with Claude.
+Original concept model. Principal author and design direction: Haneesh Mekala.
 
 Typology reference: https://dk.epal-pallets.org/load-carriers/epal-euro-pallet
 Component sizes: https://www.mecalux.com/warehouse-manual/pallet/euro-pallet

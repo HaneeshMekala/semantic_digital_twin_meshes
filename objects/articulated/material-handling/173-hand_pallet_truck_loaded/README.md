@@ -2,6 +2,7 @@
 
 The #144 hand pallet truck carrying one #163 palletised carton load on its forks: pumping the drawbar lifts the forks and the load with them.
 
+Original concept model. Principal author and design direction: Haneesh Mekala.
 Typology drawn from a public product catalogue; not a replica of, or affiliated with, any manufacturer's product.
 
 `model.blend` is editable in Blender 4.0 or newer. Its timeline shows closed/rest at frame 1,

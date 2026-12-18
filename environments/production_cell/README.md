@@ -3,6 +3,8 @@
 A small storage-and-work cell: a pallet rack against the back wall, a workbench against the right wall,
 and a loaded hand pallet truck in the aisle in front of the rack. The front is open, like a stage.
 
+Original concept model. Principal author and design direction: Haneesh Mekala.
+
 | Rest | Open |
 | --- | --- |
 | <img src="renders/rest.webp" width="360"> | <img src="renders/open.webp" width="360"> |

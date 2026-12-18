@@ -2,6 +2,7 @@
 
 Portable 5 kg CO2 extinguisher with a squeeze lever over a fixed carry handle, a sideways safety pin, and a discharge horn on a swivel that hangs in a clip at rest and swings forward to use.
 
+Original concept model. Principal author and design direction: Haneesh Mekala.
 Typology drawn from a public product catalogue; not a replica of, or affiliated with, any manufacturer's product.
 
 `model.blend` is editable in Blender 4.0 or newer. Its timeline shows closed/rest at frame 1,

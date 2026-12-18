@@ -1,5 +1,6 @@
 # Notice: Workbench with Drawers and Cupboard
 
+Original concept model. Principal author and design direction: Haneesh Mekala.
 
 Typology reference: https://www.export.kaiserkraft.com/workbenches-workstations/workbenches/workbench-modular-system/2-drawers-1-door/p/M11715096/
 That reference was used only for the kind of object and its dimensions.

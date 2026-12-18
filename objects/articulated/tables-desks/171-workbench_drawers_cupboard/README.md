@@ -2,6 +2,7 @@
 
 Steel-frame workbench with a 40 mm beech top and a cabinet hung under the right side: two drawers above a hinged-door cupboard with one shelf, leaving open knee space on the left.
 
+Original concept model. Principal author and design direction: Haneesh Mekala.
 Typology drawn from a public product catalogue; not a replica of, or affiliated with, any manufacturer's product.
 
 `model.blend` is editable in Blender 4.0 or newer. Its timeline shows closed/rest at frame 1,

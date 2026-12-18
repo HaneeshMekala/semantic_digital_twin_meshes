@@ -1,5 +1,7 @@
 # Notice: Hand Pallet Truck, Loaded
 
+Original concept model. Principal author and design direction: Haneesh Mekala.
+
 Composed from #144 Hand Pallet Truck and #163 Palletised Carton Load; their NOTICE.md files apply to the parts taken from them.
 
 Typology references: https://www.kaiserkraft.de/company/uebersichtsseite-lager/w/category_warehouse/ (#144) and https://en.wikipedia.org/wiki/EUR-pallet (#163)

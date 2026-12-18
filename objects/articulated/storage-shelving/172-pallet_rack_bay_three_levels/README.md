@@ -2,6 +2,7 @@
 
 Single pallet-rack bay for nine Euro pallets: two upright frames, two beam levels and the floor level, three pallets per level stored along the depth.
 
+Original concept model. Principal author and design direction: Haneesh Mekala.
 Typology drawn from a public product catalogue; not a replica of, or affiliated with, any manufacturer's product.
 
 `model.blend` is editable in Blender 4.0 or newer. The rack has no moving parts, so its timeline shows how it is used:

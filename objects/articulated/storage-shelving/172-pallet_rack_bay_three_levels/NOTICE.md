@@ -1,6 +1,6 @@
 # Notice: Pallet Rack Bay, Three Levels
 
-Original concept model, requested and directed by Yaharu (GitHub: HaneeshMekala), built with Claude.
+Original concept model. Principal author and design direction: Haneesh Mekala.
 
 Typology reference: https://www.ssi-schaefer.com/resource/blob/1237198/95480ac95cf399ed954157e412ea42c6/pallet-racking-systems-dam-download-en-15750--data.pdf
 (pallet rack catalogue, chapter C: frame depth 1,100 mm bay table, beam table and technical regulations).
