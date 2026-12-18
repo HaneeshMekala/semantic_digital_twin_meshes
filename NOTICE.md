@@ -49,7 +49,7 @@ Licensed under the BSD 3-Clause License, see [LICENSE.txt](LICENSE.txt) (SPDX: `
 - Objects #186–#190 in `objects/articulated/` (2026-12-18): `material-handling/186-euro_pallet/`,
   `tables-desks/187-workbench_drawers_cupboard/`, `storage-shelving/188-pallet_rack_bay_three_levels/`,
   `material-handling/189-hand_pallet_truck_loaded/` and `safety-equipment/190-co2_fire_extinguisher_5kg/`,
-  with the `build_<id>_<slug>.py` script in each folder, their entries in `collection.json`, the
+  with their build scripts `scripts/build_<slug>.py`, their entries in `collection.json`, the
   Safety Equipment category entry, and the rows that describe them in the catalogue READMEs. Each of
   these object folders carries its own `LICENSE.txt` and names its author in its `NOTICE.md` and `README.md`.
 - #189 is composed from #144 and #163, and #188's `model.blend` shows copies of #163: the parts

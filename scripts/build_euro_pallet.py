@@ -1,7 +1,7 @@
 """Build #186 Euro Pallet, Empty, headless.
 
-Run from this folder:  python build_186_euro_pallet.py   (needs the `bpy` package, Blender 4.0+)
-Writes model.blend, assets/euro_pallet_body.glb, model.urdf and renders/rest.webp, renders/open.webp.
+Run from the repository root:  python scripts/build_euro_pallet.py   (needs the `bpy` package, Blender 4.0+)
+Writes into objects/articulated/material-handling/186-euro_pallet/: model.blend, assets/euro_pallet_body.glb, model.urdf and renders/rest.webp, renders/open.webp.
 
 Every dimension below comes from the published 800 x 1200 x 144 mm flat wooden pallet build
 (EN 13698-1 / UIC 435-2 layout): 11 boards, 22 mm thick, 100 or 145 mm wide; 9 blocks, 78 mm high.
@@ -12,7 +12,7 @@ from pathlib import Path
 
 import bpy
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent / "objects" / "articulated" / "material-handling" / "186-euro_pallet"
 SLUG = "euro_pallet"
 BODY = f"{SLUG}_body"
 

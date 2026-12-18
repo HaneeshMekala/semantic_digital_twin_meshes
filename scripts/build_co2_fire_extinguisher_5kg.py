@@ -1,12 +1,12 @@
 """Build #190 CO2 Fire Extinguisher, 5 kg, headless.
 
-Run from this folder, with the project environment active (see scripts/setup_env.sh):
-    python build_190_co2_fire_extinguisher_5kg.py
+Run from the repository root, with the `bpy` package (Blender 4.0+) installed:
+    python scripts/build_co2_fire_extinguisher_5kg.py
 or with the Blender app:
-    blender -b --python build_190_co2_fire_extinguisher_5kg.py
+    blender -b --python scripts/build_co2_fire_extinguisher_5kg.py
 Add --no-render to skip the two renders while you work.
 
-Writes model.blend, assets/<link>.glb (one per link), model.urdf, renders/rest.webp and
+Writes into objects/articulated/safety-equipment/190-co2_fire_extinguisher_5kg/: model.blend, assets/<link>.glb (one per link), model.urdf, renders/rest.webp and
 renders/open.webp. Same five parts as #187:
   1. Reference dimensions  - every size, with the reference it comes from.
   2. Building blocks       - Box, Cyl (new here: round parts), Frame, Joint, Link.
@@ -24,7 +24,7 @@ from pathlib import Path
 import bpy
 from mathutils import Euler, Matrix
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent / "objects" / "articulated" / "safety-equipment" / "190-co2_fire_extinguisher_5kg"
 SLUG = "co2_fire_extinguisher_5kg"
 
 # =========================================================================================

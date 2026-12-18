@@ -1,7 +1,7 @@
 """Build #189 Hand Pallet Truck, Loaded: #144 carrying one #163, headless.
 
-Run from this folder, with the project environment active (see scripts/setup_env.sh):
-    python build_189_hand_pallet_truck_loaded.py
+Run from the repository root, with the `bpy` package (Blender 4.0+) installed:
+    python scripts/build_hand_pallet_truck_loaded.py
 Add --no-render to skip the two renders.
 
 Nothing is modelled here. The two existing models are composed:
@@ -16,7 +16,7 @@ from pathlib import Path
 
 import bpy
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent / "objects" / "articulated" / "material-handling" / "189-hand_pallet_truck_loaded"
 TRUCK = HERE.parent / "144-hand_pallet_truck"
 LOAD = HERE.parent / "163-palletised_carton_load"
 SLUG = "hand_pallet_truck_loaded"

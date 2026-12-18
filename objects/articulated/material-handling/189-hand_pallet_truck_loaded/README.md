@@ -8,7 +8,7 @@ Typology drawn from a public product catalogue; not a replica of, or affiliated 
 `model.blend` is editable in Blender 4.0 or newer. Its timeline shows closed/rest at frame 1,
 an inspection pose at frame 60 (forks and load raised, drawbar tilted, release lever pulled), and closed/rest again at frame 120.
 `model.urdf` loads independently using only local `assets/*.glb` files.
-`build_189_hand_pallet_truck_loaded.py` composes this folder from #144 and #163 (nothing is modelled anew).
+`scripts/build_hand_pallet_truck_loaded.py` composes this folder from #144 and #163 (nothing is modelled anew).
 Copy this entire folder, including its notices, for an authorized reuse.
 
 Coordinates are metres, Z up, front toward negative Y. Origin at floor level, centre of the truck's footprint, as in #144.

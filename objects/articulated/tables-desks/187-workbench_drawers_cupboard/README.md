@@ -8,7 +8,7 @@ Typology drawn from a public product catalogue; not a replica of, or affiliated 
 `model.blend` is editable in Blender 4.0 or newer. Its timeline shows closed/rest at frame 1,
 an inspection pose at frame 60 (both drawers pulled out, door open), and closed/rest again at frame 120.
 `model.urdf` loads independently using only local `assets/*.glb` files.
-`build_187_workbench_drawers_cupboard.py` rebuilds every file in this folder from the reference dimensions.
+`scripts/build_workbench_drawers_cupboard.py` rebuilds every file in this folder from the reference dimensions.
 Copy this entire folder, including its notices, for an authorized reuse.
 
 Coordinates are metres, Z up, front toward negative Y. Origin at floor level, centre of the footprint.

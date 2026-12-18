@@ -1,11 +1,11 @@
 """Build #188 Pallet Rack Bay, Three Levels, headless.
 
-Run from this folder, with the project environment active (see scripts/setup_env.sh):
-    python build_188_pallet_rack_bay_three_levels.py
+Run from the repository root, with the `bpy` package (Blender 4.0+) installed:
+    python scripts/build_pallet_rack_bay_three_levels.py
 or with the Blender app:
-    blender -b --python build_188_pallet_rack_bay_three_levels.py
+    blender -b --python scripts/build_pallet_rack_bay_three_levels.py
 
-Writes model.blend, assets/<link>.glb, model.urdf, renders/rest.webp and renders/open.webp.
+Writes into objects/articulated/storage-shelving/188-pallet_rack_bay_three_levels/: model.blend, assets/<link>.glb, model.urdf, renders/rest.webp and renders/open.webp.
 Add --no-render to skip the two renders while you work.
 
 The rack has no moving parts. Its 9 pallet positions are interaction frames, and that is
@@ -29,7 +29,7 @@ from pathlib import Path
 
 import bpy
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent / "objects" / "articulated" / "storage-shelving" / "188-pallet_rack_bay_three_levels"
 SLUG = "pallet_rack_bay_three_levels"
 
 # =========================================================================================

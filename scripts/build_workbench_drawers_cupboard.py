@@ -1,11 +1,11 @@
 """Build #187 Workbench with Drawers and Cupboard, headless.
 
-Run from this folder, with the project environment active (see scripts/setup_env.sh):
-    python build_187_workbench_drawers_cupboard.py
+Run from the repository root, with the `bpy` package (Blender 4.0+) installed:
+    python scripts/build_workbench_drawers_cupboard.py
 or with the Blender app:
-    blender -b --python build_187_workbench_drawers_cupboard.py
+    blender -b --python scripts/build_workbench_drawers_cupboard.py
 
-Writes model.blend, assets/<link>.glb (one per link), model.urdf, renders/rest.webp and
+Writes into objects/articulated/tables-desks/187-workbench_drawers_cupboard/: model.blend, assets/<link>.glb (one per link), model.urdf, renders/rest.webp and
 renders/open.webp. Add --no-render to skip the two renders (about 2 minutes) while you work.
 
 The file has four parts:
@@ -24,7 +24,7 @@ from pathlib import Path
 
 import bpy
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent / "objects" / "articulated" / "tables-desks" / "187-workbench_drawers_cupboard"
 SLUG = "workbench_drawers_cupboard"
 
 # =========================================================================================

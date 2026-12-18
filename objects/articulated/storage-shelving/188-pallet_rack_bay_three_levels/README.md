@@ -10,7 +10,7 @@ frame 1 is the empty rack, frame 60 shows nine example loads (#163 Palletised Ca
 and frame 120 is empty again. The example loads live only in the `example_loads_163` collection of the `.blend`
 and in `renders/open.webp`; `model.urdf` and `assets/` hold the empty rack.
 `model.urdf` loads independently using only local `assets/*.glb` files.
-`build_188_pallet_rack_bay_three_levels.py` rebuilds every file in this folder from the reference dimensions.
+`scripts/build_pallet_rack_bay_three_levels.py` rebuilds every file in this folder from the reference dimensions.
 Copy this entire folder, including its notices, for an authorized reuse.
 
 Coordinates are metres, Z up, front toward negative Y. Origin at floor level, centre of the footprint.
