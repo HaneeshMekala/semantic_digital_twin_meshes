@@ -122,7 +122,7 @@
    "title": "Safety Equipment",
    "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
    "added": "2026-12-15",
-   "count": 6
+   "count": 7
   }
  ],
  "objects": [
@@ -18814,6 +18814,137 @@
    },
    "variant_of": null,
    "folder": "safety-equipment/199-eyewash_station"
+  },
+  {
+   "slug": "fire_hose_reel_cabinet",
+   "name": "Fire Hose Reel Cabinet",
+   "desc": "Wall cabinet with a fire hose reel on a swing-out arm, a valve lever, a pressure gauge and a pull-out nozzle with a turning collar.",
+   "size": [
+    0.644,
+    0.282,
+    0.68
+   ],
+   "joints": [
+    {
+     "name": "fire_hose_reel_cabinet_door_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "fire_hose_reel_cabinet_latch_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.57
+    },
+    {
+     "name": "fire_hose_reel_cabinet_swing_arm_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.4
+    },
+    {
+     "name": "fire_hose_reel_cabinet_reel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0
+    },
+    {
+     "name": "fire_hose_reel_cabinet_valve_lever_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.4
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.15,
+     "inspect": 0.12
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_collar_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.57
+    }
+   ],
+   "frames": [
+    {
+     "name": "fire_hose_reel_cabinet_wall_anchor",
+     "link": "fire_hose_reel_cabinet_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_water_inlet",
+     "link": "fire_hose_reel_cabinet_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_cabinet_volume",
+     "link": "fire_hose_reel_cabinet_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_door_grip",
+     "link": "fire_hose_reel_cabinet_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_latch_control",
+     "link": "fire_hose_reel_cabinet_latch",
+     "purpose": "control"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_reel_grip",
+     "link": "fire_hose_reel_cabinet_reel",
+     "purpose": "grasp"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_valve_lever_control",
+     "link": "fire_hose_reel_cabinet_valve_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_grip",
+     "link": "fire_hose_reel_cabinet_nozzle",
+     "purpose": "grasp"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_outlet",
+     "link": "fire_hose_reel_cabinet_nozzle",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_collar_control",
+     "link": "fire_hose_reel_cabinet_nozzle_collar",
+     "purpose": "control"
+    }
+   ],
+   "id": "200",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "fire hose reel cabinet",
+    "joints": {
+     "continuous": 1,
+     "prismatic": 1,
+     "revolute": 5
+    },
+    "size_m": [
+     0.644,
+     0.282,
+     0.68
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/200-fire_hose_reel_cabinet"
   }
  ]
 }
