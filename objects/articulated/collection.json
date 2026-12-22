@@ -122,7 +122,7 @@
    "title": "Safety Equipment",
    "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
    "added": "2026-12-15",
-   "count": 4
+   "count": 5
   }
  ],
  "objects": [
@@ -18663,6 +18663,71 @@
    },
    "variant_of": null,
    "folder": "safety-equipment/197-first_aid_cabinet"
+  },
+  {
+   "slug": "emergency_stop_station",
+   "name": "Emergency Stop Station",
+   "desc": "Small wall box with a 40 mm emergency stop button that presses in and twists to release.",
+   "size": [
+    0.075,
+    0.078,
+    0.087
+   ],
+   "joints": [
+    {
+     "name": "emergency_stop_station_plunger_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.006,
+     "inspect": 0.006
+    },
+    {
+     "name": "emergency_stop_station_button_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 0.785,
+     "inspect": 0.785
+    }
+   ],
+   "frames": [
+    {
+     "name": "emergency_stop_station_wall_anchor",
+     "link": "emergency_stop_station_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "emergency_stop_station_cable_entry",
+     "link": "emergency_stop_station_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "emergency_stop_station_button_press",
+     "link": "emergency_stop_station_button",
+     "purpose": "control"
+    },
+    {
+     "name": "emergency_stop_station_button_twist",
+     "link": "emergency_stop_station_button",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "198",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "emergency stop station",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 1
+    },
+    "size_m": [
+     0.075,
+     0.078,
+     0.087
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/198-emergency_stop_station"
   }
  ]
 }
