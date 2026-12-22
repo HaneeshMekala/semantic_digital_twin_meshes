@@ -105,7 +105,7 @@
    "title": "Robot Cell Equipment",
    "blurb": "Robot portals, grippers, AMR top modules and process stations that automated cells are built from.",
    "added": "2026-10-30",
-   "count": 4
+   "count": 5
   },
   {
    "key": "stored-goods",
@@ -17900,6 +17900,88 @@
    },
    "variant_of": null,
    "folder": "tools-workshop/191-bench_pillar_drill"
+  },
+  {
+   "slug": "machine_guard_fence_door",
+   "name": "Machine Guard Fence with Door",
+   "desc": "Three-bay wire mesh safety fence on four posts: a hinged door with a slide bolt, worked by a lever on both sides, sits between two fixed panels.",
+   "size": [
+    3.3,
+    0.161,
+    2.3
+   ],
+   "joints": [
+    {
+     "name": "machine_guard_fence_door_door_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "machine_guard_fence_door_door_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.78,
+     "inspect": 0.7
+    },
+    {
+     "name": "machine_guard_fence_door_latch_bolt_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.045,
+     "inspect": 0.045
+    }
+   ],
+   "frames": [
+    {
+     "name": "machine_guard_fence_door_left_connection",
+     "link": "machine_guard_fence_door_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "machine_guard_fence_door_right_connection",
+     "link": "machine_guard_fence_door_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "machine_guard_fence_door_floor_anchor",
+     "link": "machine_guard_fence_door_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "machine_guard_fence_door_door_pull_grip",
+     "link": "machine_guard_fence_door_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "machine_guard_fence_door_door_lever_press",
+     "link": "machine_guard_fence_door_door_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "machine_guard_fence_door_door_lever_inside_press",
+     "link": "machine_guard_fence_door_door_lever",
+     "purpose": "control"
+    }
+   ],
+   "id": "192",
+   "category": "robot-cell-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "guard fence",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 2
+    },
+    "size_m": [
+     3.3,
+     0.161,
+     2.3
+    ]
+   },
+   "variant_of": null,
+   "folder": "robot-cell-equipment/192-machine_guard_fence_door"
   }
  ]
 }
