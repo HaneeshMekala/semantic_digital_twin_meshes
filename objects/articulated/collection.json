@@ -122,7 +122,7 @@
    "title": "Safety Equipment",
    "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
    "added": "2026-12-15",
-   "count": 2
+   "count": 3
   }
  ],
  "objects": [
@@ -18480,6 +18480,78 @@
    },
    "variant_of": null,
    "folder": "safety-equipment/195-ceiling_smoke_detector"
+  },
+  {
+   "slug": "manual_call_point",
+   "name": "Manual Fire Alarm Call Point",
+   "desc": "Wall-mounted fire alarm call point with a hinged clear cover, a press element and a reset key.",
+   "size": [
+    0.095,
+    0.06,
+    0.1
+   ],
+   "joints": [
+    {
+     "name": "manual_call_point_press_element_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.004,
+     "inspect": 0.004
+    },
+    {
+     "name": "manual_call_point_cover_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.2
+    },
+    {
+     "name": "manual_call_point_reset_key_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.57
+    }
+   ],
+   "frames": [
+    {
+     "name": "manual_call_point_wall_anchor",
+     "link": "manual_call_point_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "manual_call_point_press_contact",
+     "link": "manual_call_point_press_element",
+     "purpose": "control"
+    },
+    {
+     "name": "manual_call_point_cover_grip",
+     "link": "manual_call_point_cover",
+     "purpose": "grasp"
+    },
+    {
+     "name": "manual_call_point_reset_key_grip",
+     "link": "manual_call_point_reset_key",
+     "purpose": "control"
+    }
+   ],
+   "id": "196",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "manual call point",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 2
+    },
+    "size_m": [
+     0.095,
+     0.06,
+     0.1
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/196-manual_call_point"
   }
  ]
 }
