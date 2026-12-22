@@ -122,7 +122,7 @@
    "title": "Safety Equipment",
    "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
    "added": "2026-12-15",
-   "count": 5
+   "count": 6
   }
  ],
  "objects": [
@@ -18728,6 +18728,92 @@
    },
    "variant_of": null,
    "folder": "safety-equipment/198-emergency_stop_station"
+  },
+  {
+   "slug": "eyewash_station",
+   "name": "Eyewash Station",
+   "desc": "Wall-mounted eye and face wash: a push plate opens the water, and two hinged covers protect the nozzles over an open steel bowl.",
+   "size": [
+    0.393,
+    0.388,
+    0.3
+   ],
+   "joints": [
+    {
+     "name": "eyewash_station_push_plate_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 0.9,
+     "inspect": 0.8
+    },
+    {
+     "name": "eyewash_station_left_nozzle_cover_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.2
+    },
+    {
+     "name": "eyewash_station_right_nozzle_cover_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "eyewash_station_wall_anchor",
+     "link": "eyewash_station_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "eyewash_station_water_inlet",
+     "link": "eyewash_station_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "eyewash_station_drain_outlet",
+     "link": "eyewash_station_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "eyewash_station_bowl_volume",
+     "link": "eyewash_station_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "eyewash_station_push_plate_contact",
+     "link": "eyewash_station_push_plate",
+     "purpose": "control"
+    },
+    {
+     "name": "eyewash_station_left_cover_grip",
+     "link": "eyewash_station_left_nozzle_cover",
+     "purpose": "grasp"
+    },
+    {
+     "name": "eyewash_station_right_cover_grip",
+     "link": "eyewash_station_right_nozzle_cover",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "199",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "eyewash station",
+    "joints": {
+     "revolute": 3
+    },
+    "size_m": [
+     0.393,
+     0.388,
+     0.3
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/199-eyewash_station"
   }
  ]
 }
