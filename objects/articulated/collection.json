@@ -79,7 +79,7 @@
    "group": "Material & Logistics",
    "blurb": "Pallet trucks, tipping skips and other equipment for moving loads around a warehouse.",
    "added": "2026-10-19",
-   "count": 8
+   "count": 9
   },
   {
    "key": "ladders-steps",
@@ -17982,6 +17982,227 @@
    },
    "variant_of": null,
    "folder": "robot-cell-equipment/192-machine_guard_fence_door"
+  },
+  {
+   "slug": "counterbalance_forklift",
+   "name": "Counterbalance Forklift, 2.5 t",
+   "desc": "Electric seated forklift: a tilting two-stage mast lifts a carriage with two sliding forks sized for Euro pallets, with steered rear wheels, levers and pedals.",
+   "size": [
+    1.196,
+    3.35,
+    2.15
+   ],
+   "joints": [
+    {
+     "name": "counterbalance_forklift_mast_joint",
+     "type": "revolute",
+     "lower": -0.0873,
+     "upper": 0.1396,
+     "inspect": 0.1
+    },
+    {
+     "name": "counterbalance_forklift_inner_mast_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 1.5,
+     "inspect": 0.9
+    },
+    {
+     "name": "counterbalance_forklift_fork_carriage_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 1.5,
+     "inspect": 0.9
+    },
+    {
+     "name": "counterbalance_forklift_left_fork_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.25,
+     "inspect": 0.12
+    },
+    {
+     "name": "counterbalance_forklift_right_fork_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.25,
+     "inspect": 0.12
+    },
+    {
+     "name": "counterbalance_forklift_front_left_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "counterbalance_forklift_front_right_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "counterbalance_forklift_rear_left_steer_joint",
+     "type": "revolute",
+     "lower": -1.3,
+     "upper": 1.3,
+     "inspect": 0.5
+    },
+    {
+     "name": "counterbalance_forklift_rear_right_steer_joint",
+     "type": "revolute",
+     "lower": -1.3,
+     "upper": 1.3,
+     "inspect": 0.5
+    },
+    {
+     "name": "counterbalance_forklift_rear_left_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "counterbalance_forklift_rear_right_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "counterbalance_forklift_steering_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.8
+    },
+    {
+     "name": "counterbalance_forklift_lift_lever_joint",
+     "type": "revolute",
+     "lower": -0.3,
+     "upper": 0.3,
+     "inspect": 0.25
+    },
+    {
+     "name": "counterbalance_forklift_tilt_lever_joint",
+     "type": "revolute",
+     "lower": -0.3,
+     "upper": 0.3,
+     "inspect": 0.25
+    },
+    {
+     "name": "counterbalance_forklift_accelerator_pedal_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.35,
+     "inspect": 0.3
+    },
+    {
+     "name": "counterbalance_forklift_brake_pedal_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.35,
+     "inspect": 0.3
+    },
+    {
+     "name": "counterbalance_forklift_emergency_stop_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.006,
+     "inspect": 0.006
+    }
+   ],
+   "frames": [
+    {
+     "name": "counterbalance_forklift_seat_surface",
+     "link": "counterbalance_forklift_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "counterbalance_forklift_entry_grab_grip",
+     "link": "counterbalance_forklift_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "counterbalance_forklift_tow_coupling",
+     "link": "counterbalance_forklift_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "counterbalance_forklift_tether_anchor",
+     "link": "counterbalance_forklift_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "counterbalance_forklift_fork_surface",
+     "link": "counterbalance_forklift_fork_carriage",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "counterbalance_forklift_pallet_position",
+     "link": "counterbalance_forklift_fork_carriage",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "counterbalance_forklift_left_fork_pin_grip",
+     "link": "counterbalance_forklift_left_fork",
+     "purpose": "grasp"
+    },
+    {
+     "name": "counterbalance_forklift_right_fork_pin_grip",
+     "link": "counterbalance_forklift_right_fork",
+     "purpose": "grasp"
+    },
+    {
+     "name": "counterbalance_forklift_steering_wheel_knob_grip",
+     "link": "counterbalance_forklift_steering_wheel",
+     "purpose": "grasp"
+    },
+    {
+     "name": "counterbalance_forklift_lift_lever_grip",
+     "link": "counterbalance_forklift_lift_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "counterbalance_forklift_tilt_lever_grip",
+     "link": "counterbalance_forklift_tilt_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "counterbalance_forklift_accelerator_pedal_contact",
+     "link": "counterbalance_forklift_accelerator_pedal",
+     "purpose": "control"
+    },
+    {
+     "name": "counterbalance_forklift_brake_pedal_contact",
+     "link": "counterbalance_forklift_brake_pedal",
+     "purpose": "control"
+    },
+    {
+     "name": "counterbalance_forklift_emergency_stop_button_contact",
+     "link": "counterbalance_forklift_emergency_stop_button",
+     "purpose": "control"
+    }
+   ],
+   "id": "193",
+   "category": "material-handling",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "forklift",
+    "joints": {
+     "continuous": 5,
+     "prismatic": 5,
+     "revolute": 7
+    },
+    "size_m": [
+     1.196,
+     3.35,
+     2.15
+    ]
+   },
+   "variant_of": null,
+   "folder": "material-handling/193-counterbalance_forklift"
   }
  ]
 }
