@@ -122,7 +122,7 @@
    "title": "Safety Equipment",
    "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
    "added": "2026-12-15",
-   "count": 1
+   "count": 2
   }
  ],
  "objects": [
@@ -18415,6 +18415,71 @@
    },
    "variant_of": null,
    "folder": "robot-cell-equipment/194-vertical_cnc_machining_centre"
+  },
+  {
+   "slug": "ceiling_smoke_detector",
+   "name": "Ceiling Smoke Detector",
+   "desc": "Point smoke detector for a ceiling: the head twists out of its fixed base and drops free for cleaning or replacement.",
+   "size": [
+    0.1,
+    0.103,
+    0.05
+   ],
+   "joints": [
+    {
+     "name": "ceiling_smoke_detector_bayonet_ring_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 0.35,
+     "inspect": 0.35
+    },
+    {
+     "name": "ceiling_smoke_detector_head_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.08,
+     "inspect": 0.06
+    }
+   ],
+   "frames": [
+    {
+     "name": "ceiling_smoke_detector_ceiling_anchor",
+     "link": "ceiling_smoke_detector_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "ceiling_smoke_detector_head_seat",
+     "link": "ceiling_smoke_detector_bayonet_ring",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "ceiling_smoke_detector_head_grip",
+     "link": "ceiling_smoke_detector_head",
+     "purpose": "grasp"
+    },
+    {
+     "name": "ceiling_smoke_detector_test_point",
+     "link": "ceiling_smoke_detector_head",
+     "purpose": "tool_attachment"
+    }
+   ],
+   "id": "195",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "smoke detector",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 1
+    },
+    "size_m": [
+     0.1,
+     0.103,
+     0.05
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/195-ceiling_smoke_detector"
   }
  ]
 }
