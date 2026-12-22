@@ -105,7 +105,7 @@
    "title": "Robot Cell Equipment",
    "blurb": "Robot portals, grippers, AMR top modules and process stations that automated cells are built from.",
    "added": "2026-10-30",
-   "count": 5
+   "count": 6
   },
   {
    "key": "stored-goods",
@@ -18203,6 +18203,218 @@
    },
    "variant_of": null,
    "folder": "material-handling/193-counterbalance_forklift"
+  },
+  {
+   "slug": "vertical_cnc_machining_centre",
+   "name": "Vertical CNC Machining Centre",
+   "desc": "Enclosed three-axis milling machine: two sliding doors open onto a T-slot table under a vertical spindle, with a drum tool magazine, a swinging control pendant and a chip drawer.",
+   "size": [
+    2.4,
+    2.439,
+    2.772
+   ],
+   "joints": [
+    {
+     "name": "vertical_cnc_machining_centre_saddle_joint",
+     "type": "prismatic",
+     "lower": -0.203,
+     "upper": 0.203,
+     "inspect": -0.16
+    },
+    {
+     "name": "vertical_cnc_machining_centre_table_joint",
+     "type": "prismatic",
+     "lower": -0.381,
+     "upper": 0.381,
+     "inspect": -0.25
+    },
+    {
+     "name": "vertical_cnc_machining_centre_spindle_head_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.508,
+     "inspect": 0.25
+    },
+    {
+     "name": "vertical_cnc_machining_centre_spindle_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.9
+    },
+    {
+     "name": "vertical_cnc_machining_centre_tool_magazine_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.589
+    },
+    {
+     "name": "vertical_cnc_machining_centre_tool_arm_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 3.14,
+     "inspect": 3.14
+    },
+    {
+     "name": "vertical_cnc_machining_centre_left_door_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.565,
+     "inspect": 0.565
+    },
+    {
+     "name": "vertical_cnc_machining_centre_right_door_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.565,
+     "inspect": 0.565
+    },
+    {
+     "name": "vertical_cnc_machining_centre_chip_drawer_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.3975,
+     "inspect": 0.318
+    },
+    {
+     "name": "vertical_cnc_machining_centre_cabinet_door_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "vertical_cnc_machining_centre_pendant_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.57,
+     "inspect": 0.9
+    },
+    {
+     "name": "vertical_cnc_machining_centre_emergency_stop_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.006,
+     "inspect": 0.006
+    },
+    {
+     "name": "vertical_cnc_machining_centre_cycle_start_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.004,
+     "inspect": 0.004
+    },
+    {
+     "name": "vertical_cnc_machining_centre_feed_hold_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.004,
+     "inspect": 0.004
+    },
+    {
+     "name": "vertical_cnc_machining_centre_jog_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 1.57
+    }
+   ],
+   "frames": [
+    {
+     "name": "vertical_cnc_machining_centre_work_area_volume",
+     "link": "vertical_cnc_machining_centre_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_floor_anchor",
+     "link": "vertical_cnc_machining_centre_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_table_surface",
+     "link": "vertical_cnc_machining_centre_table",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_table_vice_position",
+     "link": "vertical_cnc_machining_centre_table",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_spindle_nose",
+     "link": "vertical_cnc_machining_centre_spindle",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_left_door_grip",
+     "link": "vertical_cnc_machining_centre_left_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_right_door_grip",
+     "link": "vertical_cnc_machining_centre_right_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_chip_drawer_grip",
+     "link": "vertical_cnc_machining_centre_chip_drawer",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_chip_drawer_volume",
+     "link": "vertical_cnc_machining_centre_chip_drawer",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_cabinet_door_grip",
+     "link": "vertical_cnc_machining_centre_cabinet_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_pendant_grip",
+     "link": "vertical_cnc_machining_centre_pendant",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_emergency_stop_button_contact",
+     "link": "vertical_cnc_machining_centre_emergency_stop_button",
+     "purpose": "control"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_cycle_start_button_contact",
+     "link": "vertical_cnc_machining_centre_cycle_start_button",
+     "purpose": "control"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_feed_hold_button_contact",
+     "link": "vertical_cnc_machining_centre_feed_hold_button",
+     "purpose": "control"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_jog_wheel_knob",
+     "link": "vertical_cnc_machining_centre_jog_wheel",
+     "purpose": "control"
+    }
+   ],
+   "id": "194",
+   "category": "robot-cell-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "machining centre",
+    "joints": {
+     "continuous": 3,
+     "prismatic": 9,
+     "revolute": 3
+    },
+    "size_m": [
+     2.4,
+     2.439,
+     2.772
+    ]
+   },
+   "variant_of": null,
+   "folder": "robot-cell-equipment/194-vertical_cnc_machining_centre"
   }
  ]
 }

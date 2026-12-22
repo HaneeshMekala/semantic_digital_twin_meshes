@@ -11,7 +11,7 @@
 
 - `environments/aicor_medical_lab/` and `objects/laboratory/` (including the centrifuge manuals): the AICOR laboratory
   assets and the manuals of the simulated centrifuge, except the devices #174–#185 named below.
-- `objects/articulated/`: objects #151 and later, except #170–#173 and #186–#193, and the entries and rows that
+- `objects/articulated/`: objects #151 and later, except #170–#173 and #186–#194, and the entries and rows that
   describe them in `collection.json` and the catalogue READMEs.
 - The repository's top-level `README.md`, `NOTICE.md` and `rights.json`.
 
@@ -60,6 +60,9 @@ Licensed under the BSD 3-Clause License, see [LICENSE.txt](LICENSE.txt) (SPDX: `
   `LICENSE.txt`.
 - Object #193 in `objects/articulated/material-handling/193-counterbalance_forklift/` (2026-12-22), with its build script
   `scripts/build_counterbalance_forklift.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #194 in `objects/articulated/robot-cell-equipment/194-vertical_cnc_machining_centre/` (2026-12-22), with its build script
+  `scripts/build_vertical_cnc_machining_centre.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
   `LICENSE.txt`.
 - #189 is composed from #144 and #163, and #188's `model.blend` shows copies of #163: the parts
   taken from those objects stay with the copyright holders named in their folders.
