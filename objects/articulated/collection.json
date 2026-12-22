@@ -122,7 +122,7 @@
    "title": "Safety Equipment",
    "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
    "added": "2026-12-15",
-   "count": 3
+   "count": 4
   }
  ],
  "objects": [
@@ -18552,6 +18552,117 @@
    },
    "variant_of": null,
    "folder": "safety-equipment/196-manual_call_point"
+  },
+  {
+   "slug": "first_aid_cabinet",
+   "name": "First-Aid Cabinet",
+   "desc": "Wall-mounted steel first-aid cabinet with a latched door, three door trays, two shelves and a fold-down tray.",
+   "size": [
+    0.424,
+    0.202,
+    0.58
+   ],
+   "joints": [
+    {
+     "name": "first_aid_cabinet_door_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "first_aid_cabinet_latch_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.57
+    },
+    {
+     "name": "first_aid_cabinet_folding_tray_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "first_aid_cabinet_wall_anchor",
+     "link": "first_aid_cabinet_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "first_aid_cabinet_top_surface",
+     "link": "first_aid_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "first_aid_cabinet_lower_compartment",
+     "link": "first_aid_cabinet_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "first_aid_cabinet_shelf_1_surface",
+     "link": "first_aid_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "first_aid_cabinet_shelf_2_surface",
+     "link": "first_aid_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "first_aid_cabinet_door_grip",
+     "link": "first_aid_cabinet_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "first_aid_cabinet_door_tray_1_volume",
+     "link": "first_aid_cabinet_door",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "first_aid_cabinet_door_tray_2_volume",
+     "link": "first_aid_cabinet_door",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "first_aid_cabinet_door_tray_3_volume",
+     "link": "first_aid_cabinet_door",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "first_aid_cabinet_latch_control",
+     "link": "first_aid_cabinet_latch",
+     "purpose": "control"
+    },
+    {
+     "name": "first_aid_cabinet_folding_tray_grip",
+     "link": "first_aid_cabinet_folding_tray",
+     "purpose": "grasp"
+    },
+    {
+     "name": "first_aid_cabinet_folding_tray_surface",
+     "link": "first_aid_cabinet_folding_tray",
+     "purpose": "place_surface"
+    }
+   ],
+   "id": "197",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "first-aid cabinet",
+    "joints": {
+     "revolute": 3
+    },
+    "size_m": [
+     0.424,
+     0.202,
+     0.58
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/197-first_aid_cabinet"
   }
  ]
 }
