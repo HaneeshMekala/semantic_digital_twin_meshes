@@ -61,7 +61,7 @@
    "group": "Tools & Workshop",
    "blurb": "Power tools and workshop machines: drills, saws, grinders, vacuums, compressors and pumps, plus welding, soldering, joining and adhesive equipment.",
    "added": "2026-10-18",
-   "count": 54
+   "count": 55
   },
   {
    "key": "containers-boxes",
@@ -17695,6 +17695,211 @@
    },
    "variant_of": null,
    "folder": "safety-equipment/190-co2_fire_extinguisher_5kg"
+  },
+  {
+   "slug": "bench_pillar_drill",
+   "name": "Bench Pillar Drill",
+   "desc": "Belt-driven bench drill: a three-rod feed handle lowers the quill, the T-slot table swings and cranks up the column, and a clear guard and belt cover hinge open.",
+   "size": [
+    0.369,
+    0.585,
+    1.05
+   ],
+   "joints": [
+    {
+     "name": "bench_pillar_drill_table_rack_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.45
+    },
+    {
+     "name": "bench_pillar_drill_table_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.3,
+     "inspect": 0.22
+    },
+    {
+     "name": "bench_pillar_drill_table_crank_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 1.57
+    },
+    {
+     "name": "bench_pillar_drill_table_clamp_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.2,
+     "inspect": 1.0
+    },
+    {
+     "name": "bench_pillar_drill_quill_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.085,
+     "inspect": 0.085
+    },
+    {
+     "name": "bench_pillar_drill_spindle_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.9
+    },
+    {
+     "name": "bench_pillar_drill_feed_handle_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 3.14,
+     "inspect": 3.14
+    },
+    {
+     "name": "bench_pillar_drill_depth_stop_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.085,
+     "inspect": 0.06
+    },
+    {
+     "name": "bench_pillar_drill_chuck_guard_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "bench_pillar_drill_belt_cover_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.57,
+     "inspect": 1.2
+    },
+    {
+     "name": "bench_pillar_drill_belt_tension_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.7,
+     "inspect": 0.6
+    },
+    {
+     "name": "bench_pillar_drill_start_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.003,
+     "inspect": 0.003
+    },
+    {
+     "name": "bench_pillar_drill_stop_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.003,
+     "inspect": 0.003
+    },
+    {
+     "name": "bench_pillar_drill_emergency_stop_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.006,
+     "inspect": 0.006
+    }
+   ],
+   "frames": [
+    {
+     "name": "bench_pillar_drill_base_surface",
+     "link": "bench_pillar_drill_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "bench_pillar_drill_rear_anchor",
+     "link": "bench_pillar_drill_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "bench_pillar_drill_table_surface",
+     "link": "bench_pillar_drill_table",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "bench_pillar_drill_table_vice_position",
+     "link": "bench_pillar_drill_table",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "bench_pillar_drill_table_crank_grip",
+     "link": "bench_pillar_drill_table_crank",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_table_clamp_grip",
+     "link": "bench_pillar_drill_table_clamp_lever",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_chuck_tip",
+     "link": "bench_pillar_drill_spindle",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "bench_pillar_drill_feed_handle_grip",
+     "link": "bench_pillar_drill_feed_handle",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_depth_stop_grip",
+     "link": "bench_pillar_drill_depth_stop",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_chuck_guard_grip",
+     "link": "bench_pillar_drill_chuck_guard",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_belt_cover_grip",
+     "link": "bench_pillar_drill_belt_cover",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_belt_tension_lever_grip",
+     "link": "bench_pillar_drill_belt_tension_lever",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_start_button_contact",
+     "link": "bench_pillar_drill_start_button",
+     "purpose": "control"
+    },
+    {
+     "name": "bench_pillar_drill_stop_button_contact",
+     "link": "bench_pillar_drill_stop_button",
+     "purpose": "control"
+    },
+    {
+     "name": "bench_pillar_drill_emergency_stop_button_contact",
+     "link": "bench_pillar_drill_emergency_stop_button",
+     "purpose": "control"
+    }
+   ],
+   "id": "191",
+   "category": "tools-workshop",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "pillar drill",
+    "joints": {
+     "continuous": 3,
+     "prismatic": 6,
+     "revolute": 5
+    },
+    "size_m": [
+     0.369,
+     0.585,
+     1.05
+    ]
+   },
+   "variant_of": null,
+   "folder": "tools-workshop/191-bench_pillar_drill"
   }
  ]
 }
