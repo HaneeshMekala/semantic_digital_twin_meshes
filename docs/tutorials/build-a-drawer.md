@@ -1,7 +1,7 @@
-# Tutorial: build the drawers of the workbench (#171)
+# Tutorial: build the drawers of the workbench (#187)
 
 You will write one function, `build_drawers()`, in
-`objects/articulated/tables-desks/171-workbench_drawers_cupboard/build_171_workbench_drawers_cupboard.py`.
+`scripts/build_workbench_drawers_cupboard.py`.
 Everything else (worktop, frame, cabinet, cupboard door, export, URDF, renders) already works.
 Run the script now and you get a bench with two empty drawer openings; your drawers fill them.
 
@@ -30,8 +30,7 @@ The rules for all of this are in `objects/articulated/PROMPT.md`, section 4. For
 At the top of the script, part 1, these are already computed. Print them to see the values:
 
 ```bash
-cd objects/articulated/tables-desks/171-workbench_drawers_cupboard
-python -c "import build_171_workbench_drawers_cupboard as b; print(b.DRAWER_SLOTS, b.FRONT_W, b.CAB_CX, b.CAB_Y0, b.INNER_X1 - b.INNER_X0, b.INNER_Y1 - b.INNER_Y0)"
+python -c "import sys; sys.path.insert(0, 'scripts'); import build_workbench_drawers_cupboard as b; print(b.DRAWER_SLOTS, b.FRONT_W, b.CAB_CX, b.CAB_Y0, b.INNER_X1 - b.INNER_X0, b.INNER_Y1 - b.INNER_Y0)"
 ```
 
 | Name | Meaning |
@@ -98,8 +97,7 @@ for i, (z0, z1) in enumerate(DRAWER_SLOTS):
 
 ```bash
 source .venv/bin/activate          # from the repo root
-cd objects/articulated/tables-desks/171-workbench_drawers_cupboard
-python build_171_workbench_drawers_cupboard.py --no-render   # fast: no renders
+python scripts/build_workbench_drawers_cupboard.py --no-render   # fast: no renders
 ```
 
 The last lines must read `4 links, 3 moving joints, 9 interaction frames` and list both drawer joints

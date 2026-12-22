@@ -1,6 +1,6 @@
-# Tutorial: combine two models — #173 Hand Pallet Truck, Loaded
+# Tutorial: combine two models — #189 Hand Pallet Truck, Loaded
 
-Goal: one new object, #173, that is the existing **#144 Hand Pallet Truck** carrying one
+Goal: one new object, #189, that is the existing **#144 Hand Pallet Truck** carrying one
 **#163 Palletised Carton Load**. You write the build script; Claude reviews it.
 
 We model nothing new. Both models already exist; we **compose** them, in two places:
@@ -10,7 +10,7 @@ We model nothing new. Both models already exist; we **compose** them, in two pla
 | `model.urdf` | #144's URDF + #163's body link, joined by one **fixed joint** to the forks |
 | `model.blend`, renders | #144's `.blend` + #163's GLB, **parented** to the forks object |
 
-In #172 the loads were only decoration in the render. Here the load is a real link in the URDF,
+In #188 the loads were only decoration in the render. Here the load is a real link in the URDF,
 so a robot or simulator sees the truck *and* its load, and the load lifts with the forks.
 
 ---
@@ -41,7 +41,7 @@ From `163-palletised_carton_load/model.urdf`:
 | --- | --- |
 | Origin | floor level, centre of the footprint |
 | Footprint | 0.8 (X) × 1.2 (Y), 1.043 high, 121 kg |
-| Fork opening under the top deck | 100 mm high (Euro pallet, see #170) |
+| Fork opening under the top deck | 100 mm high (Euro pallet, see #186) |
 | Visual mesh rotation | `rpy="1.5707963 0 0"` (its GLB is stored Y-up) |
 
 **Pitfall:** the two models store their GLBs differently. Keep each link's own `<visual><origin rpy>`
@@ -66,9 +66,12 @@ along the 1200 mm length, which is how a pallet truck enters a Euro pallet.
 ## Step 3. The folder and names
 
 ```
-objects/articulated/material-handling/173-hand_pallet_truck_loaded/
-  build_173_hand_pallet_truck_loaded.py
+scripts/build_hand_pallet_truck_loaded.py                  the build script
+objects/articulated/material-handling/189-hand_pallet_truck_loaded/   what it writes
 ```
+
+The script lives in `scripts/`, like every build script in the repo, and `HERE` points at the
+object folder it writes into.
 
 PROMPT.md wants every name to start with the new slug `hand_pallet_truck_loaded`:
 
@@ -81,9 +84,9 @@ PROMPT.md wants every name to start with the new slug `hand_pallet_truck_loaded`
 ## Step 4. The script skeleton (fill in the TODOs)
 
 ```python
-"""Build #173 Hand Pallet Truck, Loaded: #144 carrying one #163, headless.
+"""Build #189 Hand Pallet Truck, Loaded: #144 carrying one #163, headless.
 
-Run from this folder:  python build_173_hand_pallet_truck_loaded.py
+Run from the repository root:  python scripts/build_hand_pallet_truck_loaded.py
 """
 import re
 import shutil
@@ -92,7 +95,8 @@ from pathlib import Path
 
 import bpy
 
-HERE = Path(__file__).resolve().parent
+HERE = (Path(__file__).resolve().parent.parent / "objects" / "articulated" / "material-handling"
+        / "189-hand_pallet_truck_loaded")    # the object folder this script writes into
 TRUCK = HERE.parent / "144-hand_pallet_truck"
 LOAD = HERE.parent / "163-palletised_carton_load"
 SLUG = "hand_pallet_truck_loaded"
@@ -164,8 +168,7 @@ frame 60), so the load inherits the lift without any new animation.
 
 ```bash
 source .venv/bin/activate
-cd objects/articulated/material-handling/173-hand_pallet_truck_loaded
-python build_173_hand_pallet_truck_loaded.py --no-render
+python scripts/build_hand_pallet_truck_loaded.py --no-render
 python -c "import yourdfpy; u = yourdfpy.URDF.load('model.urdf'); print(len(u.link_map), 'links,', len(u.actuated_joints), 'moving joints')"
 ```
 

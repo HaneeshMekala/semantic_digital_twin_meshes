@@ -12,7 +12,7 @@
     <parent link="production_cell_root"/><child link="production_cell_room"/>
     <origin xyz="0 0 0" rpy="0 0 0"/>
   </joint>
-  <!-- #172 Pallet Rack Bay, Three Levels -->
+  <!-- #188 Pallet Rack Bay, Three Levels -->
   <link name="pallet_rack_bay_three_levels_body">
     <inertial><origin xyz="0 0 1.94371" rpy="0 0 0"/><mass value="248.160"/><inertia ixx="317.67271" ixy="0" ixz="0" iyy="622.27728" iyz="0" izz="434.14695"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/pallet_rack_bay_three_levels_body.glb"/></geometry></visual>
@@ -73,7 +73,7 @@
     <parent link="production_cell_root"/><child link="pallet_rack_bay_three_levels_body"/>
     <origin xyz="-1.4 1.85 0" rpy="0 0 0"/>
   </joint>
-  <!-- #171 Workbench with Drawers and Cupboard -->
+  <!-- #187 Workbench with Drawers and Cupboard -->
   <link name="workbench_drawers_cupboard_body">
     <inertial><origin xyz="0.069147 0.026687 0.524219" rpy="0 0 0"/><mass value="173.520"/><inertia ixx="24.68927" ixy="0" ixz="0" iyy="73.43473" iyz="0" izz="70.93562"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/workbench_drawers_cupboard_body.glb"/></geometry></visual>

@@ -1,10 +1,10 @@
-"""Build the production cell environment: a room with #172, #171 and #173, headless.
+"""Build the production cell environment: a room with #188, #187 and #189, headless.
 
 Run from this folder, with the project environment active (see scripts/setup_env.sh):
     python build_production_cell.py            (add --no-render to skip the renders)
 
 One room, two scenes:
-  environment.urdf     the room + fixed furniture: #172 pallet rack, #171 workbench
+  environment.urdf     the room + fixed furniture: #188 pallet rack, #187 workbench
   hand_pallet_truck_loaded.urdf, palletised_carton_load.urdf
                        movable objects, spawned by the scenes (as in aicor_medical_lab)
   scene_rest.json      every joint at 0, empty rack, truck forks lowered
@@ -30,9 +30,9 @@ HERE = Path(__file__).resolve().parent
 OBJ = HERE.parents[1] / "objects" / "articulated"
 SLUG = "production_cell"
 
-RACK = OBJ / "storage-shelving" / "172-pallet_rack_bay_three_levels"
-BENCH = OBJ / "tables-desks" / "171-workbench_drawers_cupboard"
-TRUCK = OBJ / "material-handling" / "173-hand_pallet_truck_loaded"
+RACK = OBJ / "storage-shelving" / "188-pallet_rack_bay_three_levels"
+BENCH = OBJ / "tables-desks" / "187-workbench_drawers_cupboard"
+TRUCK = OBJ / "material-handling" / "189-hand_pallet_truck_loaded"
 LOAD = OBJ / "material-handling" / "163-palletised_carton_load"
 
 # =========================================================================================
@@ -131,9 +131,9 @@ def write_environment_urdf():
                     f'<geometry><box size="{f3(s)}"/></geometry></collision>')
     room += ["  </link>", mount(f"{SLUG}_room", (0, 0, 0))]
     out = ['<?xml version="1.0"?>', f'<robot name="{SLUG}">', *room,
-           "  <!-- #172 Pallet Rack Bay, Three Levels -->", inner(RACK / "model.urdf"),
+           "  <!-- #188 Pallet Rack Bay, Three Levels -->", inner(RACK / "model.urdf"),
            mount("pallet_rack_bay_three_levels_body", RACK_POSE),
-           "  <!-- #171 Workbench with Drawers and Cupboard -->", inner(BENCH / "model.urdf"),
+           "  <!-- #187 Workbench with Drawers and Cupboard -->", inner(BENCH / "model.urdf"),
            mount("workbench_drawers_cupboard_body", BENCH_POSE), "</robot>"]
     (HERE / "environment.urdf").write_text("\n".join(out) + "\n", encoding="utf-8")
 
@@ -296,9 +296,9 @@ def build_blend():
     scene = bpy.context.scene
     scene.frame_start, scene.frame_end = 1, 120
     build_room()
-    place_blend(RACK / "model.blend", "172_pallet_rack", RACK_POSE)       # loads appear at frame 60
-    place_blend(BENCH / "model.blend", "171_workbench", BENCH_POSE)
-    place_blend(TRUCK / "model.blend", "173_pallet_truck", TRUCK_POSE)
+    place_blend(RACK / "model.blend", "188_pallet_rack", RACK_POSE)       # loads appear at frame 60
+    place_blend(BENCH / "model.blend", "187_workbench", BENCH_POSE)
+    place_blend(TRUCK / "model.blend", "189_pallet_truck", TRUCK_POSE)
     if "--no-render" not in sys.argv:
         render()
     scene.frame_set(1)

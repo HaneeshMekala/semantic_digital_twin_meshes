@@ -13,8 +13,8 @@ Original concept model. Principal author and design direction: Haneesh Mekala.
 
 | File | Contents |
 | --- | --- |
-| `environment.urdf` | room (floor + back, left and right walls) with the fixed furniture: #172 rack, #171 workbench |
-| `hand_pallet_truck_loaded.urdf` | #173, a movable object spawned by the scenes |
+| `environment.urdf` | room (floor + back, left and right walls) with the fixed furniture: #188 rack, #187 workbench |
+| `hand_pallet_truck_loaded.urdf` | #189, a movable object spawned by the scenes |
 | `palletised_carton_load.urdf` | #163, spawned nine times on the rack's pallet positions in the open scene |
 | `scene_rest.json` + `trajectory_rest.json` | every joint at 0, rack empty, truck forks lowered |
 | `scene_open.json` + `trajectory_open.json` | every joint at its inspection value, rack full |
@@ -40,9 +40,9 @@ Coordinates are metres, Z up, open front toward negative Y. Origin at floor leve
 | Item | Value |
 | --- | --- |
 | Room, inside | 6.0 x 5.0 m, walls 4.5 m high, 200 mm thick |
-| Rack #172 | centre (-1.4, 1.85), back 100 mm from the back wall |
-| Workbench #171 | centre (2.525, 0.9), turned -90° so its back is against the right wall |
-| Pallet truck #173 | at (-1.4, 0.245), forks toward rack position 1b, pallet 300 mm short of the rack |
+| Rack #188 | centre (-1.4, 1.85), back 100 mm from the back wall |
+| Workbench #187 | centre (2.525, 0.9), turned -90° so its back is against the right wall |
+| Pallet truck #189 | at (-1.4, 0.245), forks toward rack position 1b, pallet 300 mm short of the rack |
 | Aisle in front of the rack | 3.80 m; must be at least 2.2 m (see below) |
 | Floor markings | rack front line and workbench working zone, 50 mm wide |
 

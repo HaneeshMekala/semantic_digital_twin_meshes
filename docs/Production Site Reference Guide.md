@@ -33,7 +33,7 @@ Each object's `NOTICE.md` carries one line, `Typology reference: <url>`, and say
 
 - Units are metres, Z up, front facing −Y. The origin sits on the floor at the centre of the footprint.
 - Each folder holds `model.blend`, `model.urdf`, one `assets/<link>.glb` per moving part, `README.md`, `NOTICE.md` and two renders (closed and open).
-- Names are snake\_case: links `<slug>_<part>`, joints `<slug>_<part>_joint`. Ids are three digits and never reused; the next free id is **#170**.
+- Names are snake\_case: links `<slug>_<part>`, joints `<slug>_<part>_joint`. Ids are three digits and never reused; the next free id is **#191**.
 - A new object counts as a duplicate if its type and moving parts match an existing one and every dimension is within ±15%.
 - Environments (like `environments/aicor_medical_lab/`) combine a room URDF with placed objects in `scene.json`.
 
@@ -91,7 +91,7 @@ A basic production site needs about 20 object types, and the repo already has 14
 | Object | Size W × D × H (mm) | Moving parts | Reference |
 | --- | --- | --- | --- |
 | Workbench with drawers and cupboard | 1500 × 750 × 840, 40 mm beech top | 2 drawers (100 mm), 1 door | [kaiserkraft workbench](https://www.export.kaiserkraft.com/workbenches-workstations/workbenches/workbench-modular-system/2-drawers-1-door/p/M11715096/) |
-| Euro pallet, empty (built as #170) | 1200 × 800 × 144 | none | [EPAL](https://dk.epal-pallets.org/load-carriers/epal-euro-pallet) |
+| Euro pallet, empty (built as #186) | 1200 × 800 × 144 | none | [EPAL](https://dk.epal-pallets.org/load-carriers/epal-euro-pallet) |
 | Counterbalance forklift, 2.5 t | 3324 long × 1179 wide × 2181 high (mast down); forks 1004 long | mast lift, fork carriage, steering, wheels | [Linde E25 datasheet](https://www.linde-mh.com/media/Datasheets/EN_ds_e25_e35_ex_1252_25_en_c_0323_view.pdf) |
 | Vertical CNC machining centre | 3137 × 2389 × 3064 | sliding doors, table X/Y, spindle Z, control pendant swing | [Haas VF-2 layout](https://www.haascnc.com/content/dam/haascnc/pdp_feed/mld/VF-2-2SS-2TR_MLD_11_2021.pdf) |
 | Floor-standing pillar drill | 918 × 585 × 1895; table 420 × 400 | quill (160 mm), table height and swivel, feed handle | [OPTIdrill B 34H](https://www.stuermer-machines.com/product/metalworking-machines-press/optidrill-b-34h-3020333/) |
@@ -190,11 +190,11 @@ The suggested build order starts with the objects that are small, common and nee
 
 - [x] Euro pallet, empty
 
-  Built as #170 in [PR 1](https://github.com/HaneeshMekala/semantic_digital_twin_meshes/pull/1): 11 boards and 9 blocks at the published sizes, open fork pockets on all four sides.
-- [x] Workbench with drawers and cupboard (#171, built together: frame and cupboard by Claude, drawers and slide rails by Yaharu; tutorial in docs/tutorials/build-a-drawer.md)
+  Built as #186 in [PR 1](https://github.com/HaneeshMekala/semantic_digital_twin_meshes/pull/1): 11 boards and 9 blocks at the published sizes, open fork pockets on all four sides.
+- [x] Workbench with drawers and cupboard (#187, built together: frame and cupboard by Claude, drawers and slide rails by Yaharu; tutorial in docs/tutorials/build-a-drawer.md)
 - [x] Pallet rack bay, three levels
 
-  Built as #172 from the pallet-rack catalogue's 1,100 mm-deep bay table: 2,700 mm clear bay, 3,600 mm frames, beams at 1,600 and 3,100 mm, nine Euro pallet positions as place\_surface frames. Its open render puts a #163 Palletised Carton Load on every position: the first time two of our models are combined.
+  Built as #188 from the pallet-rack catalogue's 1,100 mm-deep bay table: 2,700 mm clear bay, 3,600 mm frames, beams at 1,600 and 3,100 mm, nine Euro pallet positions as place\_surface frames. Its open render puts a #163 Palletised Carton Load on every position: the first time two of our models are combined.
 - [ ] Floor-standing pillar drill
 - [ ] Machine guard fence with door
 - [ ] Wall-mounted fire extinguisher

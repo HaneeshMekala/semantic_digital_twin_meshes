@@ -2,26 +2,58 @@
 
 - **Author and design direction:** Vanessa Hassouna (33067562+sunava@users.noreply.github.com)
 - **Developed for:** AICOR Solutions
-- **Copyright:** Copyright (c) 2026, Vanessa Hassouna
+- **Copyright:** Copyright (c) 2026, Vanessa Hassouna; Copyright (c) 2026, Yannick Schröder;
+  Copyright (c) 2026, Haneesh Mekala, each for the parts listed under their name below
 - **Licence:** BSD 3-Clause License, see [LICENSE.txt](LICENSE.txt) (SPDX: `BSD-3-Clause`), for the content
-  listed under "Covered"
+  listed under "Covered", "Contribution by Yannick Schröder" and "Contribution by Haneesh Mekala"
 
-## Covered
+## Covered: Copyright (c) 2026, Vanessa Hassouna
 
 - `environments/aicor_medical_lab/` and `objects/laboratory/` (including the centrifuge manuals): the AICOR laboratory
-  assets and the manuals of the simulated centrifuge.
-- `objects/articulated/`: objects #151 and later, and the entries and rows that describe
-  them in `collection.json` and the catalogue READMEs.
+  assets and the manuals of the simulated centrifuge, except the devices #174–#185 named below.
+- `objects/articulated/`: objects #151 and later, except #170–#173 and #186–#190, and the entries and rows that
+  describe them in `collection.json` and the catalogue READMEs.
 - The repository's top-level `README.md`, `NOTICE.md` and `rights.json`.
 
-## Licence pending: contribution by Yannick Schroeder
+## Contribution by Yannick Schröder: Copyright (c) 2026, Yannick Schröder
 
-Objects #001-#150 in `objects/articulated/`, together with `PROMPT.md`, `collection.json`,
-`objects/articulated/README.md` and the category `README.md` files in the form he added
-them, were contributed by Yannick Schroeder (commit c9cb1b3, pull request #1, 2026-10-19).
-Their licence is not settled yet: the BSD-3-Clause licence of this repository does not cover
-them until he agrees. Their `NOTICE.md` and `README.md` files keep the placeholders
-`<OWNER>` and `<AUTHOR>` until then.
+Licensed under the BSD 3-Clause License, see [LICENSE.txt](LICENSE.txt) (SPDX: `BSD-3-Clause`):
+
+- Objects #001-#150 in `objects/articulated/`, together with `PROMPT.md`, `collection.json`,
+  `objects/articulated/README.md` and the category `README.md` files in the form he added
+  them (commit c9cb1b3, pull request #1, 2026-10-19). Each of these object folders carries
+  its own `LICENSE.txt` and names him in its `NOTICE.md` and `README.md`.
+- Objects #170–#173 (category Stored Goods) in `objects/articulated/stored-goods/`, the entries
+  and rows that describe them in `collection.json` and the catalogue READMEs, and the scripts that
+  build them in `scripts/build_stored_goods/` (2026-11-30). Each of these object folders carries
+  its own `LICENSE.txt` and names him in its `NOTICE.md` and `README.md`.
+- The semantic annotations: `scripts/annotate_semantics.py`, `scripts/annotation_graph.html`,
+  `tests/test_annotate_semantics.py`, the `semantics.json` file in every object folder, the
+  `group` of each category in `collection.json` and the "Semantic annotations" section of
+  `objects/articulated/README.md`. A `semantics.json` describes the model in its folder;
+  the model itself stays with the copyright holder named in that folder's `NOTICE.md`.
+- The produce models in `objects/produce/` (2026-12-01). Each model folder carries its own
+  `LICENSE.txt` and names him in its `NOTICE.md` and `README.md`.
+- The laboratory devices #174–#185 (2026-12-15) in `objects/laboratory/`: `bottle_top_dispenser/`,
+  `laboratory_bottle/`, `adjustable_pipette/`, `pipette_tip_rack/`, `refill_tip_rack/`,
+  `twist_button_pipette/`, `sample_cup/`, `disposable_syringe/`, `syringe_filter/`,
+  `autosampler_syringe/`, `bench_meter/` and `gantry_autosampler/`, their entries in
+  `objects/laboratory/collection.json` and the lines that describe them in the READMEs, and the
+  scripts that build them: `scripts/laboratory_model.py` and the `scripts/build_<folder>.py` of
+  each. Each folder carries its own `LICENSE.txt` and names him in its `NOTICE.md` and `README.md`.
+
+## Contribution by Haneesh Mekala: Copyright (c) 2026, Haneesh Mekala
+
+Licensed under the BSD 3-Clause License, see [LICENSE.txt](LICENSE.txt) (SPDX: `BSD-3-Clause`):
+
+- Objects #186–#190 in `objects/articulated/` (2026-12-18): `material-handling/186-euro_pallet/`,
+  `tables-desks/187-workbench_drawers_cupboard/`, `storage-shelving/188-pallet_rack_bay_three_levels/`,
+  `material-handling/189-hand_pallet_truck_loaded/` and `safety-equipment/190-co2_fire_extinguisher_5kg/`,
+  with their build scripts `scripts/build_<slug>.py`, their entries in `collection.json`, the
+  Safety Equipment category entry, and the rows that describe them in the catalogue READMEs. Each of
+  these object folders carries its own `LICENSE.txt` and names its author in its `NOTICE.md` and `README.md`.
+- #189 is composed from #144 and #163, and #188's `model.blend` shows copies of #163: the parts
+  taken from those objects stay with the copyright holders named in their folders.
 
 ## Not covered
 
@@ -36,3 +68,6 @@ Licence history: the laboratory assets were first described as GPL-3.0-only, the
 2026-09-25 as permission-only (`LicenseRef-AICOR-Laboratory-Assets`). On 2026-10-21 the
 copyright holder relicensed them under BSD-3-Clause. Permissions validly granted earlier are
 not withdrawn.
+
+Objects #001-#150 and the files contributed with them were unlicensed ("licence pending")
+from 2026-10-19 until 2026-10-22, when Yannick Schröder licensed them under BSD-3-Clause.
