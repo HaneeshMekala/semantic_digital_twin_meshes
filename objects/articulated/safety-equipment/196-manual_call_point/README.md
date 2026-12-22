@@ -38,8 +38,8 @@ press element to 0. The key can be reached with the cover closed.
 | Part | Reference | Ours | Why |
 | --- | --- | --- | --- |
 | Housing outline | 90 x 90 square | 95 x 100 upright | proportion, +6 % and +11 %; makes room for the key below the window |
-| Front | flat front plate | raised rim around a recessed face | profile |
-| Corners | nearly square | 6 mm radius | edges and details |
+| Front | sculpted front with a recessed window and printed symbol | plain recessed face inside a raised rim | profile |
+| Corners | radius not given | 6 mm radius | edges and details |
 | Reset key | loose key put into the front | key stays in the lock | mechanism style; gives the robot a fixed control |
 | Cover | separate clip-on accessory | built in, with an orange lift tab | module split |
 | Colour | red | light orange body, orange controls | material; the collection has no red |

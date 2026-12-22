@@ -40,7 +40,7 @@ To remove or replace the head completely, detach it from the ring at the end of 
 | Part | Reference | Ours | Why |
 | --- | --- | --- | --- |
 | Overall height | 39 | 50 | proportion; taller vent ring that a camera can see |
-| Vents | low slots in a rounded housing | 16 upright ribs around an exposed dark chamber | edges and details |
+| Vents | a few wide windows in a rounded housing | 16 upright ribs around an exposed dark chamber | edges and details |
 | Head outline | smooth round head | flat rim, sloped shoulder and separate cap | profile |
 | Grip | plain rim | three raised orange finger grips at 120° | mechanism style; shows where a gripper holds |
 | Status light | two lights | one light on the cap | layout |

@@ -40,9 +40,9 @@ come down when the door is open; behind a closed door it hits the door. It lies 
 | Outline | 452 wide, 552 high | 420 wide, 580 high | proportion, -7 % and +5 % |
 | Lock | cylinder lock with a key | turn latch without a key | mechanism style; a robot can work it |
 | Door pull | none listed | orange bar handle below the latch | mechanism style |
-| Folding tray | inside the cabinet | closes the front of the lowest compartment when up | layout |
-| Bottom compartment | open | fixed cheek panels beside the folding tray | module split |
-| Door sign | white cross on green | grey cross | material; the collection has no green |
+| Folding tray | position not given | closes the front of the lowest compartment when up | layout |
+| Bottom compartment | not described | fixed cheek panels beside the folding tray | module split |
+| Door sign | not described | plain grey cross | chosen by us; neutral, the collection has no green |
 
 ## Moving parts
 
