@@ -122,7 +122,7 @@
    "title": "Safety Equipment",
    "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
    "added": "2026-12-15",
-   "count": 7
+   "count": 8
   }
  ],
  "objects": [
@@ -18945,6 +18945,81 @@
    },
    "variant_of": null,
    "folder": "safety-equipment/200-fire_hose_reel_cabinet"
+  },
+  {
+   "slug": "aed_cabinet",
+   "name": "AED Cabinet",
+   "desc": "Indoor wall cabinet with a windowed door and a removable defibrillator that slides out by its carry handle.",
+   "size": [
+    0.404,
+    0.207,
+    0.42
+   ],
+   "joints": [
+    {
+     "name": "aed_cabinet_door_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "aed_cabinet_defibrillator_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.2,
+     "inspect": 0.17
+    }
+   ],
+   "frames": [
+    {
+     "name": "aed_cabinet_wall_anchor",
+     "link": "aed_cabinet_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "aed_cabinet_top_surface",
+     "link": "aed_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "aed_cabinet_shelf_surface",
+     "link": "aed_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "aed_cabinet_cabinet_volume",
+     "link": "aed_cabinet_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "aed_cabinet_door_grip",
+     "link": "aed_cabinet_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "aed_cabinet_defibrillator_grip",
+     "link": "aed_cabinet_defibrillator",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "201",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "aed cabinet",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 1
+    },
+    "size_m": [
+     0.404,
+     0.207,
+     0.42
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/201-aed_cabinet"
   }
  ]
 }
