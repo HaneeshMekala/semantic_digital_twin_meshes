@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <robot name="bench_pillar_drill">
   <link name="bench_pillar_drill_body">
-    <inertial><origin xyz="0.000706 0.10029 0.446995" rpy="0 0 0"/><mass value="65.806"/><inertia ixx="9.139941" ixy="-0.000939" ixz="-0.014320" iyy="8.067365" iyz="-1.252565" izz="1.534148"/></inertial>
+    <inertial><origin xyz="0.000706 0.10029 0.446995" rpy="0 0 0"/><mass value="65.806"/><inertia ixx="9.13994" ixy="-0.000938983" ixz="-0.01432" iyy="8.06736" iyz="-1.25257" izz="1.53415"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_body.glb"/></geometry></visual>
     <collision><origin xyz="0 0 0.024" rpy="0 0 0"/><geometry><box size="0.24 0.48 0.048"/></geometry></collision>
     <collision><origin xyz="-0.135 0 0.024" rpy="0 0 0"/><geometry><box size="0.03 0.42 0.048"/></geometry></collision>
@@ -73,12 +73,12 @@
     <collision><origin xyz="0.048 0.1215 0.909" rpy="0 0 0"/><geometry><box size="0.008 0.293 0.012"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_table_rack">
-    <inertial><origin xyz="0.033749 0 0.362151" rpy="0 0 0"/><mass value="1.329"/><inertia ixx="0.044947" ixy="0.000000" ixz="0.003910" iyy="0.045618" iyz="0.000000" izz="0.001369"/></inertial>
+    <inertial><origin xyz="0.033749 0 0.362151" rpy="0 0 0"/><mass value="1.3294"/><inertia ixx="0.0449472" ixy="0" ixz="0.0039101" iyy="0.0456177" iyz="0" izz="0.00136879"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_table_rack.glb"/></geometry></visual>
     <collision><origin xyz="0.049 0 0.275" rpy="0 0 0"/><geometry><box size="0.012 0.018 0.54"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_table">
-    <inertial><origin xyz="0.001823 -0.151074 0.023919" rpy="0 0 0"/><mass value="19.806"/><inertia ixx="0.255391" ixy="-0.005453" ixz="0.000863" iyy="0.135396" iyz="0.025982" izz="0.366081"/></inertial>
+    <inertial><origin xyz="0.001823 -0.151074 0.023919" rpy="0 0 0"/><mass value="19.806"/><inertia ixx="0.255391" ixy="-0.00545344" ixz="0.000863431" iyy="0.135396" iyz="0.0259823" izz="0.366081"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_table.glb"/></geometry></visual>
     <collision><origin xyz="-0.1235 -0.205 0.049" rpy="0 0 0"/><geometry><box size="0.073 0.28 0.012"/></geometry></collision>
     <collision><origin xyz="0.1235 -0.205 0.049" rpy="0 0 0"/><geometry><box size="0.073 0.28 0.012"/></geometry></collision>
@@ -107,33 +107,33 @@
     <collision><origin xyz="-0.066 0 0" rpy="0 0 0"/><geometry><box size="0.016 0.03 0.03"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_table_crank">
-    <inertial><origin xyz="0.015641 0 -0.016122" rpy="0 0 0"/><mass value="0.073"/><inertia ixx="0.000047" ixy="0.000000" ixz="0.000021" iyy="0.000060" iyz="0.000000" izz="0.000018"/></inertial>
+    <inertial><origin xyz="0.015641 0 -0.016122" rpy="0 0 0"/><mass value="0.072951"/><inertia ixx="4.67117e-05" ixy="0" ixz="2.08312e-05" iyy="6.01726e-05" iyz="0" izz="1.76617e-05"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_table_crank.glb"/></geometry></visual>
     <collision><origin xyz="0.008 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.011" length="0.016"/></geometry></collision>
     <collision><origin xyz="0.012 0 -0.0275" rpy="0 0 0"/><geometry><box size="0.008 0.014 0.065"/></geometry></collision>
     <collision><origin xyz="0.038 0 -0.055" rpy="0 1.5708 0"/><geometry><cylinder radius="0.011" length="0.044"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_table_clamp_lever">
-    <inertial><origin xyz="-0.008309 0 -0.028164" rpy="0 0 0"/><mass value="0.013"/><inertia ixx="0.000009" ixy="0.000000" ixz="-0.000000" iyy="0.000009" iyz="0.000000" izz="0.000000"/></inertial>
+    <inertial><origin xyz="-0.008309 0 -0.028164" rpy="0 0 0"/><mass value="0.013366"/><inertia ixx="9.44097e-06" ixy="0" ixz="-2.60129e-07" iyy="9.41303e-06" iyz="0" izz="3.86426e-07"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_table_clamp_lever.glb"/></geometry></visual>
     <collision><origin xyz="-0.007 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.01" length="0.014"/></geometry></collision>
     <collision><origin xyz="-0.009 0 -0.03" rpy="0 0 0"/><geometry><cylinder radius="0.005" length="0.06"/></geometry></collision>
     <collision><origin xyz="-0.009 0 -0.06" rpy="0 0 0"/><geometry><cylinder radius="0.008" length="0.018"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_quill">
-    <inertial><origin xyz="0 0 0.0425" rpy="0 0 0"/><mass value="2.996"/><inertia ixx="0.005225" ixy="0.000000" ixz="0.000000" iyy="0.005225" iyz="0.000000" izz="0.001348"/></inertial>
+    <inertial><origin xyz="0 0 0.0425" rpy="0 0 0"/><mass value="2.9964"/><inertia ixx="0.00522492" ixy="0" ixz="0" iyy="0.00522492" iyz="0" izz="0.00134837"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_quill.glb"/></geometry></visual>
     <collision><origin xyz="0 0 0.0425" rpy="0 0 0"/><geometry><cylinder radius="0.03" length="0.135"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_spindle">
-    <inertial><origin xyz="0 0 -0.038276" rpy="0 0 0"/><mass value="0.910"/><inertia ixx="0.000450" ixy="-0.000000" ixz="-0.000000" iyy="0.000450" iyz="-0.000000" izz="0.000270"/></inertial>
+    <inertial><origin xyz="0 0 -0.038276" rpy="0 0 0"/><mass value="0.90989"/><inertia ixx="0.00044957" ixy="-7.82772e-15" ixz="-1.37213e-15" iyy="0.00044957" iyz="-7.06568e-15" izz="0.000269599"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_spindle.glb"/></geometry></visual>
     <collision><origin xyz="0 0 -0.006" rpy="0 0 0"/><geometry><cylinder radius="0.014" length="0.012"/></geometry></collision>
     <collision><origin xyz="0 0 -0.0345" rpy="0 0 0"/><geometry><cylinder radius="0.026" length="0.045"/></geometry></collision>
     <collision><origin xyz="0 0 -0.066" rpy="0 0 0"/><geometry><cylinder radius="0.024" length="0.018"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_feed_handle">
-    <inertial><origin xyz="0.04717 0 0" rpy="0 0 0"/><mass value="1.396"/><inertia ixx="0.006511" ixy="0.000000" ixz="0.000000" iyy="0.004304" iyz="-0.000000" izz="0.004304"/></inertial>
+    <inertial><origin xyz="0.04717 0 0" rpy="0 0 0"/><mass value="1.3964"/><inertia ixx="0.00651118" ixy="2.17709e-11" ixz="1.64968e-11" iyy="0.00430431" iyz="-1.53516e-11" izz="0.00430431"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_feed_handle.glb"/></geometry></visual>
     <collision><origin xyz="0.03 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.06"/></geometry></collision>
     <collision><origin xyz="0.06938 -0.074062 -0.026956" rpy="1.91986 0.3 0.425164"/><geometry><cylinder radius="0.006" length="0.165"/></geometry></collision>
@@ -144,12 +144,12 @@
     <collision><origin xyz="0.093761 0.027372 0.155236" rpy="-0.174533 0.3 -0.026444"/><geometry><cylinder radius="0.017" length="0.044"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_depth_stop">
-    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="0.008"/><inertia ixx="0.000000" ixy="0.000000" ixz="0.000000" iyy="0.000000" iyz="0.000000" izz="0.000001"/></inertial>
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="0.0076001"/><inertia ixx="4.35741e-07" ixy="0" ixz="0" iyy="4.35741e-07" iyz="0" izz="5.4721e-07"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_depth_stop.glb"/></geometry></visual>
     <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><cylinder radius="0.012" length="0.016"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_chuck_guard">
-    <inertial><origin xyz="0.039915 -0.032777 -0.050136" rpy="0 0 0"/><mass value="0.224"/><inertia ixx="0.000450" ixy="0.000117" ixz="0.000232" iyy="0.000913" iyz="-0.000099" izz="0.000888"/></inertial>
+    <inertial><origin xyz="0.039915 -0.032777 -0.050136" rpy="0 0 0"/><mass value="0.22379"/><inertia ixx="0.00044975" ixy="0.000116606" ixz="0.000232067" iyy="0.000913491" iyz="-9.91136e-05" izz="0.000888159"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_chuck_guard.glb"/></geometry></visual>
     <collision><origin xyz="0 0 -0.03" rpy="0 0 0"/><geometry><cylinder radius="0.007" length="0.06"/></geometry></collision>
     <collision><origin xyz="0 -0.035 -0.03" rpy="0 0 0"/><geometry><box size="0.01 0.07 0.012"/></geometry></collision>
@@ -158,7 +158,7 @@
     <collision><origin xyz="0.0665 -0.08 -0.108" rpy="1.5708 0 0"/><geometry><cylinder radius="0.009" length="0.017"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_belt_cover">
-    <inertial><origin xyz="0.121287 -0.001262 0.090605" rpy="0 0 0"/><mass value="2.292"/><inertia ixx="0.060243" ixy="0.000372" ixz="0.000134" iyy="0.023724" iyz="-0.000132" izz="0.074901"/></inertial>
+    <inertial><origin xyz="0.121287 -0.001262 0.090605" rpy="0 0 0"/><mass value="2.2917"/><inertia ixx="0.0602432" ixy="0.000372201" ixz="0.000134461" iyy="0.0237237" iyz="-0.000131875" izz="0.0749007"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_belt_cover.glb"/></geometry></visual>
     <collision><origin xyz="0.238034 0.192231 0.066" rpy="0 0 1.66897"/><geometry><box size="0.009508 0.003 0.132"/></geometry></collision>
     <collision><origin xyz="0.236188 0.201511 0.066" rpy="0 0 1.86532"/><geometry><box size="0.009508 0.003 0.132"/></geometry></collision>
@@ -202,24 +202,24 @@
     <collision><origin xyz="0.25 -0.1275 0.045" rpy="0 0 0"/><geometry><box size="0.02 0.09 0.012"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_belt_tension_lever">
-    <inertial><origin xyz="-0.008323 0 -0.039517" rpy="0 0 0"/><mass value="0.020"/><inertia ixx="0.000025" ixy="0.000000" ixz="-0.000001" iyy="0.000025" iyz="0.000000" izz="0.000001"/></inertial>
+    <inertial><origin xyz="-0.008323 0 -0.039517" rpy="0 0 0"/><mass value="0.01966"/><inertia ixx="2.53721e-05" ixy="0" ixz="-5.25583e-07" iyy="2.52589e-05" iyz="0" izz="7.07804e-07"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_belt_tension_lever.glb"/></geometry></visual>
     <collision><origin xyz="-0.007 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.012" length="0.014"/></geometry></collision>
     <collision><origin xyz="-0.009 0 -0.04" rpy="0 0 0"/><geometry><cylinder radius="0.005" length="0.08"/></geometry></collision>
     <collision><origin xyz="-0.009 0 -0.08" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.024"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_start_button">
-    <inertial><origin xyz="0 -0.0035 0" rpy="0 0 0"/><mass value="0.002"/><inertia ixx="0.000000" ixy="0.000000" ixz="0.000000" iyy="0.000000" iyz="0.000000" izz="0.000000"/></inertial>
+    <inertial><origin xyz="0 -0.0035 0" rpy="0 0 0"/><mass value="0.0023091"/><inertia ixx="6.71555e-08" ixy="0" ixz="0" iyy="1.15454e-07" iyz="2.11118e-15" izz="6.71555e-08"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_start_button.glb"/></geometry></visual>
     <collision><origin xyz="0 -0.0035 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.01" length="0.007"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_stop_button">
-    <inertial><origin xyz="0 -0.0035 0" rpy="0 0 0"/><mass value="0.002"/><inertia ixx="0.000000" ixy="0.000000" ixz="0.000000" iyy="0.000000" iyz="0.000000" izz="0.000000"/></inertial>
+    <inertial><origin xyz="0 -0.0035 0" rpy="0 0 0"/><mass value="0.0023091"/><inertia ixx="6.71555e-08" ixy="0" ixz="0" iyy="1.15454e-07" iyz="2.11118e-15" izz="6.71555e-08"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_stop_button.glb"/></geometry></visual>
     <collision><origin xyz="0 -0.0035 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.01" length="0.007"/></geometry></collision>
   </link>
   <link name="bench_pillar_drill_emergency_stop_button">
-    <inertial><origin xyz="0 -0.010599 0" rpy="0 0 0"/><mass value="0.044"/><inertia ixx="0.000004" ixy="0.000000" ixz="0.000000" iyy="0.000003" iyz="0.000000" izz="0.000004"/></inertial>
+    <inertial><origin xyz="0 -0.010599 0" rpy="0 0 0"/><mass value="0.04379"/><inertia ixx="3.86409e-06" ixy="0" ixz="0" iyy="3.43964e-06" iyz="4.6208e-14" izz="3.86409e-06"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/bench_pillar_drill_emergency_stop_button.glb"/></geometry></visual>
     <collision><origin xyz="0 -0.007 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.01" length="0.014"/></geometry></collision>
     <collision><origin xyz="0 -0.02 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.02" length="0.012"/></geometry></collision>
