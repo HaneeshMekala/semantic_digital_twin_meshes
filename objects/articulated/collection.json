@@ -18750,15 +18750,15 @@
      "name": "eyewash_station_left_nozzle_cover_joint",
      "type": "revolute",
      "lower": 0,
-     "upper": 1.57,
-     "inspect": 1.2
+     "upper": 2.0,
+     "inspect": 1.9
     },
     {
      "name": "eyewash_station_right_nozzle_cover_joint",
      "type": "revolute",
      "lower": 0,
-     "upper": 1.57,
-     "inspect": 1.2
+     "upper": 2.0,
+     "inspect": 1.9
     }
    ],
    "frames": [

@@ -7,7 +7,7 @@ Original concept model by Haneesh Mekala.
 Typology drawn from a published eyewash datasheet; not a replica of, or affiliated with, any manufacturer's product.
 
 `model.blend` is editable in Blender 4.0 or newer. Its timeline shows closed/rest at frame 1,
-an inspection pose at frame 60 (push plate pushed back, both nozzle covers open), and closed/rest again at frame 120.
+an inspection pose at frame 60 (push plate pushed back, both nozzle covers open, water running), and closed/rest again at frame 120.
 `model.urdf` loads independently using only local `assets/*.glb` files.
 `scripts/build_eyewash_station.py` rebuilds the model files and renders in this folder.
 Copy this entire folder, including its notices, for an authorized reuse.
@@ -16,12 +16,14 @@ Coordinates are metres, Z up, front toward negative Y. Origin at the back-bottom
 bracket; the back face at y = 0 lies on the wall. The lowest point is the drain trap.
 Use a unique URDF parser prefix for each instance.
 Collision uses boxes and cylinders per part and a ring of tilted boxes for the bowl wall, so the bowl stays open.
-Masses/inertias are approximate model parameters (about 4.6 kg in total; the reference weighs 4 kg), not manufacturer specifications.
+Masses/inertias are approximate model parameters (about 4.8 kg in total; the reference weighs 4 kg), not manufacturer specifications.
 
 The joints are independent: pushing the plate does not open the covers. On the real product the water jets lift them, so move
 the cover joints together with the plate to mimic that.
-The nozzles sit 240 mm above the origin. The reference asks for nozzles 838 to 1143 mm above the floor, so mount the origin
-between 598 and 903 mm high.
+The water exists only in `model.blend` and the open render: it grows from nothing at frame 1 to full flow at frame 60. It is
+not in the URDF or the GLB files, so a simulator has to add its own.
+The nozzles sit 250 mm above the origin. The reference asks for nozzles 838 to 1143 mm above the floor, so mount the origin
+between 588 and 893 mm high.
 
 ## Reference dimensions
 
@@ -30,8 +32,10 @@ between 598 and 903 mm high.
 | Overall | 393 x 388 x 300 | changed by us (reference 429 x 400 x 295) |
 | Wall to nozzles | 245 | changed by us (reference 275) |
 | Bowl | Ø280, 286 with the rim, 60 deep | chosen by us |
-| Nozzle spacing | 130 | chosen by us |
-| Nozzle covers | Ø46 | chosen by us |
+| Nozzle spacing | 120 | chosen by us |
+| Spray heads | Ø34, seven holes, tilted 0.2 rad inward | chosen by us |
+| Water jets | 85 above the nozzles | chosen by us (reference: at most 203) |
+| Nozzle covers | Ø39, open 2.0 rad (115°) | chosen by us |
 | Push plate | 100 x 105 | chosen by us |
 | Push plate travel | 0.9 rad (52°) | chosen by us |
 | Nozzle height above the floor | 838 to 1143 | reference (mounting rule) |
@@ -44,6 +48,7 @@ between 598 and 903 mm high.
 | Bowl | rounded bowl | straight-sided cone with a rolled rim | profile |
 | Push plate | tilted plate with a printed hand symbol | plain upright orange plate | edges and details |
 | Drain | curved trap and pipe fittings | plain round trap with a straight pipe to the wall | edges and details |
+| Nozzles | slim spray heads, one flow control | curved tap arms with hex nuts and flared spray heads | profile |
 | Nozzle covers | loose dust covers lifted by the water | covers on a hinge with an orange lift tab | mechanism style; the covers stay attached |
 | Wall sign | separate sign included | left out | module split |
 
@@ -52,8 +57,8 @@ between 598 and 903 mm high.
 | Joint | Motion | Inspection position |
 | --- | --- | --- |
 | `eyewash_station_push_plate_joint` | revolute, 0 to 0.9 rad; pushes back toward the wall to open the water | 0.800 |
-| `eyewash_station_left_nozzle_cover_joint` | revolute, 0 to 1.57 rad; flips up from the front edge | 1.200 |
-| `eyewash_station_right_nozzle_cover_joint` | revolute, 0 to 1.57 rad; flips up from the front edge | 1.200 |
+| `eyewash_station_left_nozzle_cover_joint` | revolute, 0 to 2 rad; flips up from the front edge | 1.900 |
+| `eyewash_station_right_nozzle_cover_joint` | revolute, 0 to 2 rad; flips up from the front edge | 1.900 |
 
 ## Interaction frames
 
