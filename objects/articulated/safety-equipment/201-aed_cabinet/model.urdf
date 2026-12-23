@@ -5,10 +5,10 @@
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/aed_cabinet_body.glb"/></geometry></visual>
     <collision><origin xyz="-0.19925 -0.08 0.21" rpy="0 0 0"/><geometry><box size="0.0015 0.16 0.42"/></geometry></collision>
     <collision><origin xyz="0.19925 -0.08 0.21" rpy="0 0 0"/><geometry><box size="0.0015 0.16 0.42"/></geometry></collision>
-    <collision><origin xyz="0 -0.08 0.00075" rpy="0 0 0"/><geometry><box size="0.397 0.16 0.0015"/></geometry></collision>
-    <collision><origin xyz="0 -0.08 0.41925" rpy="0 0 0"/><geometry><box size="0.397 0.16 0.0015"/></geometry></collision>
+    <collision><origin xyz="0 -0.08 -0.0015" rpy="0 0 0"/><geometry><box size="0.397 0.16 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.08 0.417" rpy="0 0 0"/><geometry><box size="0.397 0.16 0.006"/></geometry></collision>
     <collision><origin xyz="0 -0.00075 0.21" rpy="0 0 0"/><geometry><box size="0.397 0.0015 0.417"/></geometry></collision>
-    <collision><origin xyz="0 -0.07075 0.05925" rpy="0 0 0"/><geometry><box size="0.397 0.1385 0.0015"/></geometry></collision>
+    <collision><origin xyz="0 -0.07075 0.057" rpy="0 0 0"/><geometry><box size="0.397 0.1385 0.006"/></geometry></collision>
     <collision><origin xyz="0 -0.02575 0.39925" rpy="0 0 0"/><geometry><box size="0.1 0.0485 0.0385"/></geometry></collision>
     <collision><origin xyz="0.18925 -0.1525 0.205" rpy="0 0 0"/><geometry><box size="0.0185 0.015 0.03"/></geometry></collision>
     <collision><origin xyz="-0.119 -0.0775 0.0675" rpy="0 0 0"/><geometry><box size="0.004 0.115 0.015"/></geometry></collision>

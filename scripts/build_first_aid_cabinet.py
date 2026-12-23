@@ -23,6 +23,7 @@ SLUG = "first_aid_cabinet"
 
 HALF_W, HEIGHT, CARCASS_Y = 0.210, 0.580, -0.155
 SHEET = 0.0015
+SUPPORT_T = 0.006
 DOOR_BACK_Y, DOOR_FRONT_Y = -0.157, -0.175
 DOOR_T = DOOR_BACK_Y - DOOR_FRONT_Y
 DOOR_W = 2 * HALF_W
@@ -107,19 +108,25 @@ def span(x0, x1, y0, y1, z0, z1, material, **options):
     return Box(((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2), (x1 - x0, y1 - y0, z1 - z0), material, **options)
 
 
+def support_sheet(x0, x1, y0, y1, top, material):
+    """Thin visible sheet whose collision box reaches SUPPORT_T below the same top surface."""
+    return [span(x0, x1, y0, y1, top - SHEET, top, material, collide=False),
+            span(x0, x1, y0, y1, top - SUPPORT_T, top, material, visible=False)]
+
+
 def build_body():
     inner = HALF_W - SHEET
     shapes = [
         span(-HALF_W, -inner, CARCASS_Y, 0, 0, HEIGHT, "front"),
         span(inner, HALF_W, CARCASS_Y, 0, 0, HEIGHT, "front"),
-        span(-inner, inner, CARCASS_Y, 0, 0, SHEET, "front"),
-        span(-inner, inner, CARCASS_Y, 0, HEIGHT - SHEET, HEIGHT, "front"),
+        *support_sheet(-inner, inner, CARCASS_Y, 0, SHEET, "front"),
+        *support_sheet(-inner, inner, CARCASS_Y, 0, HEIGHT, "front"),
         span(-inner, inner, -SHEET, 0, SHEET, HEIGHT - SHEET, "front"),
     ]
     for s in (-1, 1):
         shapes.append(span(*sorted((s * (FLAP_HALF_W + 0.001), s * inner)), -0.151, -0.1495, SHEET, 0.150, "front"))
     for z in SHELF_Z:
-        shapes.append(span(-inner, inner, SHELF_FRONT_Y, -SHEET, z - SHEET, z, "steel"))
+        shapes += support_sheet(-inner, inner, SHELF_FRONT_Y, -SHEET, z, "steel")
         shapes.append(span(-inner, inner, SHELF_FRONT_Y, SHELF_FRONT_Y + SHEET, z, z + 0.012, "steel"))
     for z in (0.080, 0.500):
         shapes.append(Cylinder((HALF_W, DOOR_BACK_Y, z), 0.004, 0.050, "graphite", collide=False))
@@ -154,7 +161,7 @@ def build_door():
     for i, z in enumerate(TRAY_Z, 1):
         x0, x1 = cx - TRAY_HALF_W, cx + TRAY_HALF_W
         shapes += [
-            span(x0, x1, y0, y1, z, z + SHEET, "steel"),
+            *support_sheet(x0, x1, y0, y1, z + SHEET, "steel"),
             span(x0, x1, y1 - SHEET, y1, z + SHEET, z + TRAY_H, "steel"),
             span(x0, x0 + SHEET, y0, y1 - SHEET, z + SHEET, z + TRAY_H, "steel"),
             span(x1 - SHEET, x1, y0, y1 - SHEET, z + SHEET, z + TRAY_H, "steel"),
@@ -175,7 +182,8 @@ def build_latch():
 
 def build_folding_tray():
     shapes = [
-        span(-FLAP_HALF_W, FLAP_HALF_W, -SHEET, 0, 0, FLAP_H, "steel"),
+        span(-FLAP_HALF_W, FLAP_HALF_W, -SHEET, 0, 0, FLAP_H, "steel", collide=False),
+        span(-FLAP_HALF_W, FLAP_HALF_W, -SUPPORT_T, 0, 0, FLAP_H, "steel", visible=False),
         span(-FLAP_HALF_W, FLAP_HALF_W, 0, FLAP_LIP, FLAP_H - SHEET, FLAP_H, "steel"),
         span(-0.045, 0.045, -SHEET, 0.010, FLAP_H, FLAP_H + 0.012, "accent"),
     ]

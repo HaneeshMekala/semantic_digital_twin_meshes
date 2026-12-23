@@ -16,6 +16,8 @@ Coordinates are metres, Z up, front toward negative Y. Origin at the back-bottom
 the back face at y = 0 lies on the wall.
 Use a unique URDF parser prefix for each instance.
 Collision uses one box per sheet panel, so the compartment, the shelves and the door trays stay open.
+Sheets that carry things collide as 6 mm thick boxes under the same visible 1.5 mm surface, so items dropped on them do not
+fall through in a simulator. Under the cabinet floor this reaches 4.5 mm below the origin.
 Masses/inertias are approximate model parameters (about 13 kg empty), not manufacturer specifications.
 
 The joints are independent: the door can move while the latch is closed, so turn the latch first. The folding tray can only

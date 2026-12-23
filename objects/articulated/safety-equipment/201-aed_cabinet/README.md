@@ -16,6 +16,8 @@ Coordinates are metres, Z up, front toward negative Y. Origin at the back-bottom
 the back face at y = 0 lies on the wall.
 Use a unique URDF parser prefix for each instance.
 Collision uses one box per sheet panel, so the cabinet stays open around the defibrillator.
+Sheets that carry things collide as 6 mm thick boxes under the same visible 1.5 mm surface, so items dropped on them do not
+fall through in a simulator. Under the cabinet floor this reaches 4.5 mm below the origin.
 Masses/inertias are approximate model parameters (about 10 kg, of which the defibrillator is 2.2 kg), not manufacturer specifications.
 
 The defibrillator slides on its shelf between two low rails and needs the door open; behind a closed door it hits it. To carry

@@ -23,6 +23,7 @@ SLUG = "aed_cabinet"
 
 HALF_W, HEIGHT, CARCASS_Y = 0.200, 0.420, -0.160
 SHEET = 0.0015
+SUPPORT_T = 0.006
 DOOR_BACK_Y, DOOR_T, DOOR_W = -0.162, 0.018, 0.400
 WINDOW = (0.055, 0.345, 0.070, 0.325)
 PULL_X, PULL_Z = 0.372, (0.155, 0.245)
@@ -114,15 +115,21 @@ def panel_with_opening(plane, t0, t1, outer, hole, material, **options):
             for a, b, c, d in pieces if b - a > 1e-6 and d - c > 1e-6]
 
 
+def support_sheet(x0, x1, y0, y1, top, material):
+    """Thin visible sheet whose collision box reaches SUPPORT_T below the same top surface."""
+    return [span(x0, x1, y0, y1, top - SHEET, top, material, collide=False),
+            span(x0, x1, y0, y1, top - SUPPORT_T, top, material, visible=False)]
+
+
 def build_body():
     inner = HALF_W - SHEET
     shapes = [
         span(-HALF_W, -inner, CARCASS_Y, 0, 0, HEIGHT, "front"),
         span(inner, HALF_W, CARCASS_Y, 0, 0, HEIGHT, "front"),
-        span(-inner, inner, CARCASS_Y, 0, 0, SHEET, "front"),
-        span(-inner, inner, CARCASS_Y, 0, HEIGHT - SHEET, HEIGHT, "front"),
+        *support_sheet(-inner, inner, CARCASS_Y, 0, SHEET, "front"),
+        *support_sheet(-inner, inner, CARCASS_Y, 0, HEIGHT, "front"),
         span(-inner, inner, -SHEET, 0, SHEET, HEIGHT - SHEET, "front"),
-        span(-inner, inner, -0.140, -SHEET, SHELF_Z - SHEET, SHELF_Z, "steel"),
+        *support_sheet(-inner, inner, -0.140, -SHEET, SHELF_Z, "steel"),
         span(-0.050, 0.050, -0.050, -SHEET, 0.380, HEIGHT - SHEET, "graphite", rho=600),
         span(0.180, inner, CARCASS_Y, -0.145, 0.190, 0.220, "graphite", rho=4000),
     ]
